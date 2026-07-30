@@ -1,0 +1,2001 @@
+applicant_income,coapplicant_income,loan_amount,loan_term_months,credit_history,education,self_employed,property_area,dependents,married,loan_status
+6988.84,404.75,60.63,360,1.0,Graduate,No,Urban,1,Yes,1
+5249.17,1652.2,222.32,120,1.0,Graduate,No,Semiurban,0,No,1
+5014.67,656.07,59.8,120,1.0,Graduate,Yes,Urban,3+,Yes,1
+5014.71,507.47,102.94,360,1.0,Graduate,No,Urban,2,No,1
+10772.38,4462.63,92.64,240,1.0,Graduate,No,Urban,0,Yes,1
+7834.3,427.15,263.33,240,1.0,Graduate,No,Rural,1,No,1
+4469.02,1408.29,217.71,120,1.0,Graduate,No,Rural,0,Yes,1
+7127.51,393.91,28.28,180,1.0,Not Graduate,No,Semiurban,2,Yes,1
+6250.95,3067.04,127.53,360,0.0,Graduate,No,Urban,0,Yes,0
+1960.37,964.55,66.92,300,1.0,Graduate,No,Rural,0,No,1
+3363.4,2769.12,139.4,240,0.0,Not Graduate,No,Semiurban,0,Yes,0
+6454.76,2059.65,178.03,180,1.0,Graduate,No,Rural,0,No,1
+10323.42,5408.23,145.47,240,,Not Graduate,No,Urban,0,Yes,1
+5034.87,314.72,,180,1.0,Not Graduate,Yes,Semiurban,1,No,0
+4304.02,559.52,111.87,360,1.0,Graduate,,Urban,0,No,1
+5892.49,2667.43,147.85,360,0.0,Graduate,No,Urban,1,No,1
+4182.82,1711.51,180.2,360,0.0,Graduate,No,Rural,1,Yes,0
+4877.37,1111.93,100.84,120,1.0,Not Graduate,No,Semiurban,1,Yes,1
+5565.08,4768.5,79.19,180,1.0,Graduate,No,Semiurban,0,No,1
+3281.26,1334.04,89.87,300,1.0,Graduate,No,Semiurban,0,Yes,1
+8014.36,679.2,120.61,300,1.0,Not Graduate,No,Rural,0,No,1
+2993.96,2792.06,129.34,360,0.0,Graduate,No,Semiurban,2,No,0
+2814.37,1368.79,152.22,300,1.0,Not Graduate,No,Rural,0,Yes,1
+6125.98,1451.7,85.0,240,0.0,Not Graduate,No,Semiurban,1,Yes,0
+7740.74,2184.56,182.82,180,1.0,Not Graduate,Yes,Rural,1,Yes,1
+6056.09,2245.08,293.01,180,0.0,Not Graduate,No,Semiurban,0,Yes,0
+5305.52,552.36,93.02,180,0.0,Graduate,No,Rural,2,No,0
+4855.15,1060.86,372.84,240,1.0,Not Graduate,No,Urban,0,No,0
+4488.75,358.66,312.47,120,1.0,Graduate,No,Urban,3+,Yes,0
+8811.68,1730.28,129.13,240,0.0,Graduate,No,Urban,0,No,1
+6482.83,4410.61,118.72,180,1.0,Graduate,No,Semiurban,0,Yes,1
+4659.89,574.41,89.16,180,1.0,Not Graduate,No,Rural,0,Yes,1
+4022.13,290.38,196.27,180,,Not Graduate,No,Urban,2,Yes,0
+7340.01,780.78,133.66,300,1.0,Not Graduate,,Semiurban,,No,1
+8720.39,1104.17,140.99,120,0.0,Graduate,No,Rural,0,No,0
+8377.68,2259.07,80.15,240,1.0,Not Graduate,No,Urban,0,Yes,1
+3694.05,1012.86,199.04,180,0.0,Not Graduate,No,Urban,0,Yes,0
+4836.07,1753.21,113.79,360,1.0,Graduate,No,Semiurban,2,Yes,1
+4447.42,883.14,69.83,120,1.0,Graduate,Yes,Rural,0,No,1
+5132.37,1153.53,123.88,360,1.0,Graduate,No,Semiurban,1,Yes,1
+7981.42,658.89,83.09,120,1.0,Graduate,No,Urban,0,Yes,1
+9902.86,481.98,243.59,180,,Graduate,No,Semiurban,1,No,0
+6590.75,2316.33,,120,1.0,Graduate,No,Semiurban,0,Yes,1
+4088.61,935.79,125.73,120,1.0,Graduate,Yes,Urban,1,Yes,1
+5507.64,1847.47,214.72,180,0.0,Graduate,No,Urban,2,Yes,0
+10714.07,649.47,212.1,360,1.0,Graduate,No,Rural,0,No,1
+5828.7,1340.76,14.71,360,1.0,Graduate,No,Rural,1,No,1
+4860.1,130.86,89.95,300,1.0,Not Graduate,No,Urban,1,Yes,0
+5049.63,994.98,136.7,360,,Graduate,No,Urban,0,Yes,0
+6577.69,713.88,102.25,360,1.0,Graduate,No,Rural,0,Yes,1
+3754.74,2983.49,,120,1.0,Graduate,No,Semiurban,2,Yes,1
+4397.4,410.46,219.12,300,1.0,Graduate,No,Urban,,Yes,0
+8323.96,1191.85,100.09,180,1.0,Not Graduate,No,Urban,3+,Yes,1
+6496.18,1714.61,152.42,180,1.0,Graduate,No,Semiurban,2,Yes,1
+5855.44,2704.2,209.7,240,1.0,Graduate,,Rural,0,No,1
+8505.02,2452.41,250.67,300,1.0,Not Graduate,Yes,Rural,0,Yes,0
+3970.1,1267.63,70.03,120,0.0,Graduate,No,Semiurban,0,No,1
+4792.82,1410.02,73.58,240,1.0,Graduate,No,Urban,,Yes,1
+6403.24,2981.68,143.93,240,1.0,Graduate,Yes,Semiurban,0,Yes,1
+6304.36,1248.73,37.09,180,1.0,Graduate,No,Urban,0,Yes,1
+2673.92,1526.53,75.63,360,0.0,Not Graduate,No,Rural,2,Yes,0
+4578.81,3048.41,231.01,120,1.0,Graduate,No,Urban,3+,No,1
+5192.22,5899.28,175.8,300,1.0,Not Graduate,No,Urban,3+,No,1
+6714.08,1625.91,120.61,240,0.0,Not Graduate,Yes,Urban,0,Yes,1
+6294.53,1963.53,162.84,120,1.0,Graduate,No,Urban,3+,No,1
+5409.22,2401.83,181.84,180,1.0,Graduate,No,Urban,0,No,1
+1953.31,3028.7,56.45,240,1.0,Graduate,No,Rural,0,Yes,1
+5531.55,2750.65,99.14,240,1.0,Graduate,No,Semiurban,1,Yes,1
+5757.59,825.72,246.41,180,1.0,Graduate,,Rural,0,Yes,0
+14719.97,1707.19,145.23,180,1.0,Graduate,Yes,Urban,3+,No,1
+5116.0,2763.73,149.61,180,1.0,Graduate,No,Semiurban,0,Yes,1
+6418.64,3466.63,125.9,120,1.0,Not Graduate,No,Urban,0,Yes,1
+9115.66,1193.55,,120,0.0,Graduate,No,Rural,0,Yes,1
+7784.14,1676.94,92.19,120,1.0,Graduate,No,Rural,2,Yes,1
+10080.38,1821.01,157.97,360,1.0,Not Graduate,No,Urban,0,No,1
+2695.38,1374.49,100.4,240,1.0,Graduate,No,Urban,1,Yes,1
+3404.71,1645.13,71.49,120,1.0,Graduate,No,Semiurban,1,Yes,1
+4256.53,8270.35,76.95,360,1.0,Graduate,No,Semiurban,1,No,1
+2465.33,1154.58,248.91,240,1.0,Graduate,No,Urban,0,Yes,0
+5779.62,1226.5,,120,1.0,Graduate,No,Semiurban,0,Yes,1
+3538.73,256.22,224.66,180,1.0,Graduate,No,Urban,1,No,0
+10655.41,208.51,149.96,300,1.0,Graduate,,Urban,3+,No,1
+3805.08,1915.15,113.46,120,1.0,Not Graduate,No,Urban,2,Yes,1
+4805.92,2771.46,83.86,300,1.0,Graduate,No,Rural,0,Yes,1
+7984.68,2430.3,178.15,120,0.0,Graduate,No,Urban,0,No,0
+2976.88,647.85,211.23,180,1.0,Graduate,No,Urban,,No,0
+2381.07,2331.74,186.67,300,1.0,Graduate,,Urban,2,No,0
+6092.39,1211.2,60.01,360,1.0,Graduate,No,Semiurban,0,No,1
+6301.07,986.05,97.35,180,0.0,Not Graduate,Yes,Urban,1,Yes,0
+7881.05,369.45,103.73,300,1.0,Graduate,Yes,Rural,3+,No,1
+7064.92,723.04,38.19,300,1.0,Graduate,No,Rural,0,Yes,1
+6405.69,1947.42,162.03,180,1.0,Graduate,Yes,Urban,0,No,1
+4015.68,1693.92,173.64,180,1.0,Graduate,No,Urban,3+,No,1
+6223.9,1514.55,170.65,180,0.0,Graduate,No,Urban,0,Yes,0
+6394.61,111.95,156.82,240,1.0,Graduate,No,Rural,0,Yes,1
+3944.81,1526.29,108.5,360,1.0,Graduate,No,Semiurban,0,Yes,1
+11962.71,815.12,82.04,120,0.0,Graduate,No,Semiurban,0,Yes,1
+6920.31,1702.93,,300,1.0,Graduate,No,Urban,1,Yes,1
+3434.29,3090.96,150.57,120,0.0,Graduate,No,Semiurban,0,No,1
+7898.19,921.92,234.93,180,1.0,Graduate,No,Rural,0,Yes,1
+8486.99,1443.04,133.63,360,1.0,Not Graduate,No,Urban,1,Yes,1
+6739.65,4749.84,131.31,360,0.0,Graduate,No,Semiurban,0,No,1
+4987.66,1640.79,40.43,240,1.0,Not Graduate,Yes,Urban,0,Yes,1
+3864.53,1310.46,,180,1.0,Graduate,No,Urban,1,No,1
+5402.5,657.59,243.33,300,1.0,Graduate,Yes,Rural,2,Yes,0
+6531.74,2377.16,121.11,240,1.0,Graduate,No,Rural,0,Yes,1
+5633.77,558.37,116.39,180,1.0,Graduate,No,Semiurban,,Yes,1
+10276.28,3183.53,104.78,240,1.0,Graduate,Yes,Rural,1,No,1
+7383.54,2144.4,181.15,120,1.0,Graduate,No,Urban,1,Yes,1
+3658.92,839.93,39.22,180,1.0,Not Graduate,Yes,Rural,0,Yes,1
+3257.39,677.78,224.77,300,0.0,Graduate,No,Semiurban,0,Yes,0
+6946.13,692.56,113.72,300,1.0,Graduate,No,Semiurban,0,No,1
+5040.46,213.13,157.05,180,1.0,Graduate,No,Semiurban,2,Yes,1
+7662.31,1882.04,188.2,240,1.0,Not Graduate,Yes,Rural,0,No,1
+6918.53,133.27,76.42,360,1.0,Not Graduate,No,Rural,2,No,1
+5413.32,1246.4,,180,1.0,Graduate,No,Rural,1,Yes,1
+3679.19,1184.03,112.43,300,1.0,Not Graduate,No,Rural,1,Yes,1
+2519.45,1023.58,66.34,120,0.0,Graduate,No,Rural,3+,Yes,1
+6173.53,1872.73,210.4,300,0.0,Graduate,No,Semiurban,0,Yes,0
+2951.65,841.72,107.67,360,1.0,Graduate,No,Semiurban,0,No,1
+3607.06,1529.21,64.77,300,1.0,Not Graduate,No,Rural,0,Yes,1
+6008.03,3183.1,131.01,360,1.0,Not Graduate,No,Urban,0,Yes,1
+5752.25,2034.97,54.64,180,1.0,Not Graduate,No,Semiurban,0,Yes,1
+3128.91,951.14,100.42,300,1.0,Graduate,No,Urban,0,Yes,1
+8902.93,1341.49,149.06,240,1.0,Not Graduate,No,Urban,3+,Yes,1
+8800.04,1024.52,51.26,240,1.0,Graduate,No,Semiurban,1,No,1
+7044.04,1170.71,175.43,300,1.0,Graduate,No,Urban,2,Yes,1
+7040.27,1564.6,134.54,300,0.0,Graduate,No,Urban,0,Yes,1
+7044.08,351.96,188.74,120,1.0,Graduate,No,Semiurban,,Yes,1
+22701.41,269.42,187.7,300,1.0,Graduate,No,Semiurban,0,Yes,1
+8454.97,607.49,98.56,120,1.0,Graduate,No,Rural,0,Yes,1
+7464.01,1937.25,100.02,120,0.0,Not Graduate,No,Semiurban,1,No,0
+3826.02,2130.64,162.9,120,0.0,Graduate,No,Urban,0,Yes,0
+5008.26,2358.26,69.77,120,1.0,Graduate,No,Semiurban,2,No,1
+13998.48,629.95,70.04,180,1.0,Not Graduate,No,Rural,,No,1
+2020.22,1436.77,91.28,240,0.0,Graduate,No,Semiurban,0,Yes,0
+4463.54,975.75,57.53,120,1.0,Graduate,No,Urban,0,No,1
+8923.77,1209.59,64.34,240,0.0,Graduate,Yes,Semiurban,3+,Yes,1
+3942.85,961.5,65.59,120,1.0,Graduate,No,Urban,,Yes,1
+7552.92,1631.25,,240,1.0,Graduate,No,Semiurban,1,Yes,1
+5718.97,754.08,105.26,300,1.0,Graduate,No,Rural,0,No,1
+4075.0,2946.51,202.94,300,1.0,Not Graduate,No,Rural,0,Yes,1
+1819.84,2964.37,108.9,240,1.0,Graduate,No,Semiurban,1,No,1
+6097.38,1894.24,122.05,120,1.0,Graduate,,Urban,0,Yes,1
+3786.55,2715.19,282.74,180,0.0,Graduate,No,Rural,0,Yes,0
+5307.8,337.52,29.0,240,1.0,Graduate,No,Urban,0,Yes,1
+7013.73,3063.56,141.88,360,1.0,Graduate,No,Semiurban,2,No,1
+8157.46,1765.27,113.81,180,1.0,Not Graduate,No,Rural,0,Yes,0
+4456.83,794.18,149.17,360,1.0,Not Graduate,No,Rural,0,Yes,1
+4071.38,726.41,94.41,240,,Graduate,Yes,Urban,0,Yes,1
+2926.1,3780.62,108.53,120,1.0,Not Graduate,No,Rural,0,Yes,0
+8332.27,2384.69,229.57,360,1.0,Graduate,No,Urban,0,Yes,1
+13099.3,1184.39,161.78,240,1.0,Graduate,No,Urban,0,Yes,1
+8725.49,333.34,111.42,180,0.0,Graduate,No,Semiurban,0,Yes,1
+9568.07,3169.81,83.13,120,1.0,Graduate,No,Urban,0,Yes,1
+3958.54,485.6,69.63,360,0.0,Not Graduate,No,Rural,2,Yes,0
+6831.1,990.34,97.64,240,1.0,Graduate,No,Urban,0,No,1
+7857.67,1183.1,116.67,120,1.0,Graduate,No,Rural,0,Yes,1
+699.42,716.67,282.21,120,1.0,Not Graduate,No,Urban,0,Yes,0
+3342.12,1141.54,136.67,300,1.0,Not Graduate,No,Semiurban,0,No,1
+10987.1,1326.07,88.6,120,1.0,Not Graduate,No,Semiurban,1,Yes,1
+2650.59,1122.82,29.09,240,1.0,Graduate,No,Urban,0,No,1
+10228.71,1691.31,81.82,180,1.0,Graduate,No,Urban,0,Yes,1
+2641.6,3874.15,97.71,300,1.0,Graduate,No,Urban,0,No,1
+3421.53,351.24,143.45,240,0.0,Graduate,No,Semiurban,0,No,0
+6885.36,1503.0,99.64,240,1.0,Not Graduate,No,Urban,2,No,1
+5782.9,490.77,288.75,240,1.0,Not Graduate,Yes,Urban,0,No,0
+4659.36,315.71,112.46,360,0.0,Not Graduate,No,Rural,0,Yes,1
+10799.69,2574.86,206.35,360,1.0,Graduate,No,Semiurban,0,Yes,1
+2965.07,1600.38,48.69,180,1.0,Not Graduate,No,Semiurban,1,No,1
+5215.67,294.18,123.5,240,1.0,Not Graduate,,Urban,0,Yes,0
+7267.73,1140.72,82.3,360,1.0,Graduate,No,Urban,0,No,1
+6360.45,609.0,209.17,360,1.0,Graduate,No,Rural,0,Yes,1
+4135.91,1172.8,103.15,360,1.0,Not Graduate,No,Urban,0,No,1
+4206.92,2184.56,232.74,180,1.0,Graduate,Yes,Semiurban,0,Yes,1
+8103.77,2030.05,174.26,180,1.0,Not Graduate,No,Rural,0,Yes,1
+8270.72,967.19,96.04,240,1.0,Graduate,No,Semiurban,1,No,1
+6434.98,2658.42,68.9,300,1.0,Not Graduate,,Urban,3+,Yes,1
+3714.17,3352.38,85.05,240,1.0,Not Graduate,No,Rural,1,Yes,1
+4269.75,2210.05,108.6,360,1.0,Graduate,No,Semiurban,0,Yes,1
+5545.99,837.5,173.7,360,1.0,Not Graduate,,Semiurban,1,No,0
+5909.69,1203.47,125.68,120,0.0,Graduate,No,Semiurban,1,No,1
+7141.33,3793.04,189.32,240,1.0,Graduate,No,Urban,2,No,1
+5092.04,1027.63,241.65,360,1.0,Graduate,Yes,Urban,1,Yes,0
+8023.82,2034.61,129.13,360,1.0,Graduate,No,Urban,1,Yes,1
+7984.65,707.98,73.19,300,1.0,Not Graduate,No,Urban,0,Yes,1
+9711.67,2671.26,152.65,120,1.0,Not Graduate,No,Semiurban,0,Yes,1
+5654.62,637.22,304.48,240,0.0,Graduate,,Rural,0,Yes,0
+6483.07,1245.05,194.6,180,0.0,Graduate,No,Urban,0,No,1
+5269.36,1983.59,146.87,240,0.0,Graduate,Yes,Rural,0,Yes,0
+3735.45,4314.41,78.51,240,0.0,Graduate,No,Semiurban,0,Yes,0
+12963.79,1578.59,114.54,300,0.0,Not Graduate,No,Urban,1,Yes,0
+9170.61,1080.04,50.58,240,1.0,Graduate,No,Semiurban,3+,Yes,1
+7913.12,1015.22,66.58,300,1.0,Graduate,Yes,Urban,0,Yes,1
+5568.31,2591.37,,300,1.0,Graduate,Yes,Urban,0,Yes,1
+3581.22,1870.29,44.09,360,1.0,Graduate,No,Rural,2,Yes,1
+8527.22,2154.09,105.78,180,1.0,Not Graduate,No,Semiurban,3+,No,1
+5227.37,3616.0,62.5,300,1.0,Graduate,No,Semiurban,0,Yes,1
+6740.09,1396.36,68.45,120,1.0,Graduate,No,Semiurban,0,No,1
+4262.09,1775.93,130.34,120,1.0,Not Graduate,No,Rural,0,Yes,1
+6259.33,1004.02,85.12,180,1.0,Not Graduate,Yes,Rural,0,Yes,1
+4385.97,684.01,55.54,300,1.0,Not Graduate,No,Semiurban,2,Yes,1
+4465.53,806.93,94.24,180,0.0,Not Graduate,No,Semiurban,1,Yes,0
+6223.34,74.81,54.41,360,1.0,Not Graduate,No,Urban,,Yes,1
+2622.44,1969.24,225.67,120,0.0,Graduate,No,Urban,2,Yes,0
+2686.46,1826.26,178.45,240,1.0,Graduate,No,Rural,1,No,0
+3936.42,1939.47,178.05,120,1.0,Graduate,No,Urban,3+,Yes,0
+5064.71,643.97,80.71,300,,Not Graduate,,Semiurban,,Yes,1
+8130.52,819.06,156.77,180,1.0,Graduate,No,Semiurban,0,Yes,1
+5195.54,796.33,140.05,120,1.0,Graduate,Yes,Urban,0,Yes,1
+5552.15,2851.38,84.07,240,1.0,Graduate,No,Urban,0,No,1
+4884.55,1535.28,121.62,240,1.0,Not Graduate,No,Rural,3+,Yes,1
+6478.93,1384.91,49.14,180,0.0,Graduate,No,Urban,3+,Yes,1
+3717.65,2295.45,69.93,180,1.0,Graduate,No,Rural,,Yes,1
+5322.77,798.65,119.89,120,1.0,Graduate,No,Urban,0,Yes,1
+6707.24,1744.62,97.15,300,1.0,Not Graduate,No,Urban,0,Yes,1
+6201.23,4685.57,149.93,360,1.0,Graduate,Yes,Urban,2,Yes,1
+5632.71,3159.85,85.3,240,1.0,Graduate,No,Urban,1,No,1
+5663.78,1725.47,104.78,180,1.0,Graduate,No,Semiurban,0,No,1
+6992.7,1424.89,125.09,360,1.0,Graduate,No,Semiurban,0,Yes,1
+13241.54,1927.5,81.46,360,1.0,Graduate,No,Semiurban,1,No,1
+3837.04,3456.27,103.84,360,1.0,Graduate,No,Urban,2,Yes,1
+13410.75,3293.73,139.56,300,1.0,Graduate,No,Rural,0,Yes,1
+3755.12,3846.87,256.87,180,1.0,Not Graduate,No,Urban,0,No,1
+1701.49,1600.24,81.72,240,1.0,Graduate,No,Semiurban,1,Yes,1
+4344.66,131.83,97.4,180,,Graduate,Yes,Rural,3+,Yes,0
+6533.47,4469.75,193.66,120,1.0,Not Graduate,No,Rural,0,Yes,1
+12007.47,682.65,217.24,240,1.0,Not Graduate,No,Semiurban,0,No,1
+3578.98,2269.23,164.21,180,1.0,Graduate,No,Urban,0,Yes,1
+6974.44,135.62,214.51,240,0.0,Graduate,No,Rural,0,No,1
+2827.43,1362.94,79.21,120,1.0,Not Graduate,No,Rural,0,Yes,1
+11815.77,1029.13,204.51,240,1.0,Not Graduate,No,Semiurban,1,Yes,1
+9247.65,3852.65,181.56,360,1.0,Graduate,No,Rural,,Yes,1
+4469.68,1741.57,67.93,300,0.0,Graduate,Yes,Rural,1,Yes,0
+2229.54,1352.03,105.59,120,1.0,Graduate,No,Rural,0,No,1
+9893.88,1883.45,33.63,240,0.0,Graduate,No,Urban,0,No,1
+5308.3,36.63,134.42,120,1.0,Graduate,No,Urban,0,Yes,1
+9460.68,782.86,202.69,360,1.0,Graduate,No,Semiurban,0,Yes,1
+5613.6,889.95,94.75,300,1.0,Graduate,No,Urban,0,Yes,1
+5722.67,2100.22,72.43,120,1.0,Graduate,No,Rural,2,Yes,1
+4512.44,552.83,69.64,360,1.0,Graduate,No,Urban,0,Yes,1
+7374.76,1549.24,124.13,360,1.0,Graduate,No,Rural,0,No,1
+5917.67,1253.33,163.49,360,1.0,Graduate,Yes,Rural,1,Yes,1
+7042.24,820.19,259.53,240,1.0,Graduate,Yes,Urban,2,No,1
+2490.24,866.95,31.82,180,1.0,Not Graduate,Yes,Urban,0,No,1
+9608.01,1244.41,244.02,120,1.0,Graduate,No,Urban,0,Yes,1
+10660.26,189.49,138.09,180,0.0,Not Graduate,No,Urban,1,No,0
+5905.25,2317.4,197.98,360,1.0,Graduate,No,Semiurban,0,No,1
+12820.79,678.34,176.34,180,,Graduate,,Urban,1,No,1
+11494.13,1082.61,128.06,360,1.0,Graduate,No,Semiurban,0,Yes,1
+7445.14,3759.47,125.59,360,0.0,Not Graduate,,Rural,2,Yes,1
+9949.9,2345.19,152.07,300,1.0,Graduate,No,Semiurban,0,No,1
+8816.25,462.79,109.86,300,1.0,Graduate,No,Rural,3+,Yes,1
+2166.17,25.37,114.49,180,0.0,Graduate,No,Semiurban,0,No,0
+4930.25,1941.67,6.67,120,0.0,Not Graduate,No,Semiurban,2,Yes,1
+7673.63,1117.39,167.45,180,1.0,Not Graduate,No,Rural,0,Yes,1
+10971.68,1556.18,81.56,120,1.0,Graduate,No,Semiurban,0,No,1
+2730.16,2291.06,207.18,180,1.0,Graduate,No,Rural,0,Yes,0
+2243.25,2546.8,198.8,240,1.0,Graduate,No,Urban,2,No,0
+5457.23,948.93,97.66,240,0.0,Graduate,No,Rural,0,Yes,0
+1768.5,1228.45,168.28,120,0.0,Graduate,No,Semiurban,0,Yes,0
+5372.14,1782.19,157.8,300,,Not Graduate,No,Urban,0,Yes,0
+6605.1,1867.43,92.34,120,1.0,Not Graduate,No,Semiurban,3+,No,1
+3499.82,1544.86,174.4,180,1.0,Graduate,Yes,Urban,0,No,0
+5439.08,3485.37,252.69,360,0.0,Graduate,No,Rural,0,No,0
+8458.86,1852.43,210.63,240,1.0,Graduate,No,Urban,3+,Yes,1
+4334.82,2267.47,55.17,360,1.0,Graduate,No,Urban,3+,Yes,1
+3785.84,1643.06,160.52,240,1.0,Graduate,No,Urban,0,No,1
+5327.1,548.99,194.21,180,1.0,Graduate,No,Semiurban,2,Yes,0
+3322.21,780.69,,240,1.0,Graduate,Yes,Urban,0,No,1
+12393.24,443.64,,120,0.0,Graduate,No,Rural,0,No,1
+5691.91,2744.99,83.75,360,,Not Graduate,No,Rural,2,Yes,1
+3974.9,292.34,109.28,360,1.0,Graduate,No,Rural,2,No,1
+6173.22,1189.21,85.53,180,1.0,Graduate,No,Urban,0,No,1
+5313.83,992.37,78.04,360,0.0,Graduate,No,Rural,0,No,1
+5046.49,971.12,151.95,180,1.0,Graduate,,Semiurban,0,Yes,1
+4334.28,1041.94,58.12,300,1.0,Not Graduate,No,Rural,2,No,1
+4236.01,3927.08,112.46,120,0.0,Not Graduate,No,Urban,3+,Yes,0
+2518.93,173.17,151.99,240,0.0,Graduate,Yes,Rural,0,Yes,0
+9943.22,3197.68,86.18,240,0.0,Not Graduate,No,Urban,2,Yes,0
+7231.52,1114.82,224.62,240,1.0,Graduate,No,Urban,0,Yes,1
+6446.22,2432.72,117.15,300,1.0,Not Graduate,Yes,Rural,1,Yes,1
+5274.9,1417.46,272.3,120,1.0,Graduate,No,Semiurban,0,Yes,1
+3470.23,490.11,54.32,360,1.0,Graduate,No,Semiurban,1,No,1
+3859.24,3404.3,154.96,360,1.0,Graduate,No,Rural,0,Yes,1
+2663.03,3058.35,139.82,120,1.0,Not Graduate,No,Urban,3+,Yes,1
+4085.55,526.29,103.11,120,1.0,Graduate,No,Rural,0,Yes,1
+3238.18,2047.76,128.45,240,1.0,Not Graduate,No,Urban,0,Yes,0
+11210.95,812.18,166.42,360,1.0,Graduate,No,Urban,2,Yes,1
+8210.49,306.59,181.99,120,0.0,Not Graduate,No,Urban,0,Yes,0
+5802.97,679.87,119.14,360,1.0,Graduate,No,Semiurban,0,No,1
+3650.88,3272.09,155.96,120,1.0,Not Graduate,No,Semiurban,0,No,1
+3318.54,2473.98,81.35,180,1.0,Graduate,No,Rural,2,Yes,1
+5120.94,1051.94,183.72,240,1.0,Graduate,Yes,Semiurban,0,Yes,1
+8360.39,3282.46,246.05,120,1.0,Not Graduate,Yes,Urban,0,Yes,1
+2700.61,2901.73,190.64,300,1.0,Not Graduate,No,Urban,0,Yes,0
+7189.83,680.83,85.63,120,1.0,Graduate,No,Rural,3+,Yes,1
+4077.01,3823.95,74.33,180,0.0,Graduate,No,Urban,0,No,1
+4429.77,984.28,354.76,300,1.0,Graduate,No,Rural,0,Yes,0
+5726.73,1098.05,238.1,300,1.0,Graduate,Yes,Rural,1,No,0
+3710.32,178.96,,120,1.0,Graduate,No,Urban,0,Yes,1
+5003.13,799.07,253.99,180,1.0,Graduate,No,Semiurban,,Yes,0
+3561.42,1196.49,126.32,300,,Graduate,No,Urban,3+,Yes,0
+4233.96,1677.01,180.68,240,1.0,Not Graduate,No,Urban,0,Yes,0
+7795.31,491.75,223.46,240,1.0,Not Graduate,No,Rural,2,Yes,1
+5861.47,709.04,109.84,360,0.0,Graduate,No,Semiurban,2,Yes,0
+7782.38,3879.6,160.46,360,0.0,Graduate,No,Rural,0,Yes,1
+4051.93,2772.46,211.42,180,,Graduate,No,Urban,0,Yes,0
+7213.22,3125.55,71.44,300,1.0,Graduate,No,Rural,,Yes,1
+2351.79,1276.41,104.16,240,1.0,Graduate,,Rural,2,Yes,0
+5725.58,1713.72,209.11,240,0.0,Graduate,Yes,Urban,0,Yes,0
+7423.9,2080.1,141.74,180,1.0,Graduate,No,Rural,0,Yes,1
+2302.74,3842.15,132.38,300,0.0,Graduate,No,Urban,1,Yes,0
+4074.51,299.41,124.5,180,1.0,Not Graduate,No,Rural,0,Yes,0
+5723.77,869.2,219.73,120,1.0,Not Graduate,No,Semiurban,0,No,0
+8634.62,1601.0,75.78,240,1.0,Graduate,,Urban,3+,No,1
+4233.7,1424.26,100.46,180,,Graduate,Yes,Semiurban,0,No,0
+7088.75,701.12,57.83,180,1.0,Not Graduate,No,Rural,2,Yes,1
+10229.85,1954.42,108.07,120,0.0,Graduate,No,Semiurban,1,Yes,1
+7233.1,898.55,138.25,360,1.0,Not Graduate,No,Semiurban,0,No,1
+5089.96,1346.63,40.49,240,1.0,Not Graduate,No,Semiurban,1,Yes,1
+6618.27,1892.83,82.04,180,0.0,Not Graduate,No,Rural,0,Yes,1
+4175.68,934.45,141.63,240,1.0,Graduate,Yes,Urban,0,Yes,0
+5827.48,2332.71,159.21,360,1.0,Graduate,Yes,Rural,0,Yes,1
+5206.06,2633.53,281.92,180,1.0,Not Graduate,,Rural,1,No,1
+6521.55,724.9,171.02,120,1.0,Graduate,No,Rural,1,Yes,0
+4598.71,893.19,116.77,240,1.0,Graduate,No,Urban,3+,Yes,1
+6686.04,563.66,136.38,120,1.0,Graduate,No,Rural,2,No,1
+4578.04,1323.76,138.75,360,0.0,Graduate,No,Rural,0,Yes,0
+8175.36,1676.18,100.55,360,1.0,Not Graduate,No,Urban,2,Yes,1
+4796.65,1009.64,144.68,240,1.0,Graduate,No,Urban,0,No,1
+1803.97,1641.97,97.98,360,1.0,Not Graduate,No,Urban,0,Yes,1
+3372.16,873.54,148.31,300,1.0,Not Graduate,No,Semiurban,0,No,1
+5647.88,897.48,124.43,240,1.0,Graduate,No,Urban,1,Yes,1
+11166.93,1740.12,114.09,300,1.0,Graduate,No,Semiurban,0,No,1
+8036.97,947.67,115.79,360,1.0,Not Graduate,No,Semiurban,0,No,1
+1601.32,1269.2,184.98,240,1.0,Graduate,No,Rural,0,Yes,0
+2575.05,1785.31,176.34,300,1.0,Not Graduate,No,Semiurban,0,Yes,0
+9119.0,1624.47,111.06,360,1.0,Not Graduate,No,Rural,3+,Yes,1
+7405.74,883.97,181.49,180,1.0,Graduate,No,Semiurban,3+,Yes,1
+13789.6,2818.03,123.19,180,1.0,Not Graduate,Yes,Urban,1,No,1
+4491.61,2014.52,124.16,120,1.0,Graduate,No,Rural,1,Yes,1
+3673.22,1601.15,100.6,180,1.0,Graduate,No,Semiurban,1,Yes,1
+5787.58,494.58,267.43,300,0.0,Not Graduate,,Rural,2,No,0
+4450.79,1450.78,253.71,180,1.0,Not Graduate,No,Urban,1,Yes,0
+8743.19,785.44,89.48,240,0.0,Graduate,Yes,Semiurban,0,No,1
+4379.2,1911.46,107.66,240,1.0,Graduate,No,Semiurban,0,Yes,1
+4929.13,24.24,154.02,240,0.0,Graduate,Yes,Urban,0,Yes,0
+3426.66,1085.72,168.14,180,1.0,Graduate,Yes,Semiurban,0,Yes,0
+7800.48,851.26,72.27,180,1.0,Graduate,No,Semiurban,0,No,1
+3533.5,2338.75,79.13,120,1.0,Graduate,No,Rural,2,Yes,1
+6741.57,187.39,16.42,360,1.0,Graduate,No,Semiurban,1,Yes,1
+12010.16,1380.87,168.4,120,1.0,Not Graduate,No,Urban,,Yes,1
+2138.79,1997.11,54.89,300,,Graduate,No,Semiurban,0,No,1
+10442.34,4317.0,89.89,240,1.0,Graduate,No,Rural,1,Yes,1
+6357.57,895.09,195.05,180,1.0,Not Graduate,No,Semiurban,0,No,1
+3159.76,1697.29,190.66,360,,Not Graduate,No,Rural,0,Yes,0
+5888.4,203.31,260.27,360,1.0,Not Graduate,No,Semiurban,2,Yes,0
+7699.96,1327.6,302.73,180,1.0,Graduate,Yes,Rural,0,Yes,1
+3790.63,2958.43,425.92,120,1.0,Graduate,Yes,Rural,2,Yes,0
+6913.25,4344.57,,360,1.0,Graduate,No,Semiurban,2,No,1
+10828.51,1815.47,93.14,120,,Graduate,No,Urban,,Yes,0
+4376.57,280.01,156.98,180,,Graduate,No,Urban,0,No,0
+3406.44,3280.55,,120,1.0,Graduate,No,Semiurban,,Yes,1
+5280.21,282.88,112.99,240,0.0,Graduate,No,Semiurban,0,No,0
+5745.7,448.5,138.06,180,1.0,Graduate,No,Semiurban,0,Yes,1
+8942.32,3467.92,162.89,180,1.0,Graduate,No,Semiurban,,No,1
+5200.3,1254.16,171.63,360,1.0,Graduate,No,Semiurban,2,Yes,1
+4564.69,812.18,111.19,360,1.0,Graduate,No,Urban,3+,No,1
+3364.74,2192.94,63.78,360,1.0,Graduate,No,Rural,2,Yes,1
+2312.3,1510.32,71.73,240,1.0,Graduate,No,Rural,0,Yes,0
+2877.48,2780.85,37.42,240,1.0,Graduate,No,Urban,1,Yes,1
+2868.97,1562.96,94.94,300,1.0,Graduate,No,Urban,0,No,1
+4953.66,1589.73,57.84,180,1.0,Graduate,No,Rural,0,Yes,1
+2537.31,2714.12,98.46,360,0.0,Graduate,No,Urban,2,No,0
+5460.43,1240.84,156.2,180,1.0,Not Graduate,No,Semiurban,0,Yes,0
+11890.54,610.56,64.64,120,1.0,Graduate,No,Urban,0,No,1
+9057.47,2281.64,134.16,240,1.0,Graduate,No,Urban,2,Yes,1
+4931.48,1054.14,110.57,300,1.0,Not Graduate,No,Urban,0,Yes,1
+15270.39,1656.9,152.12,120,1.0,Graduate,No,Urban,3+,Yes,1
+5754.92,151.88,170.03,180,1.0,Graduate,No,Rural,0,Yes,1
+6129.35,1201.47,106.99,240,1.0,Graduate,No,Rural,2,Yes,1
+5234.05,862.27,,360,1.0,Not Graduate,,Rural,0,Yes,1
+5515.52,145.6,110.79,120,0.0,Graduate,No,Rural,0,No,1
+4306.1,1231.44,100.06,240,1.0,Graduate,Yes,Semiurban,,No,1
+4964.69,1264.21,87.47,180,1.0,Graduate,No,Semiurban,1,Yes,1
+10473.59,1745.67,162.3,180,0.0,Graduate,No,Rural,2,Yes,0
+9491.12,2924.95,237.73,120,0.0,Graduate,No,Rural,1,Yes,0
+1761.35,2612.01,223.91,120,1.0,Not Graduate,No,Rural,3+,Yes,0
+2686.38,914.34,61.2,120,1.0,Graduate,No,Urban,2,Yes,1
+3815.99,1534.45,,300,1.0,Graduate,No,Semiurban,0,No,1
+8392.61,1930.62,76.68,360,1.0,Graduate,No,Semiurban,1,No,1
+9585.29,936.46,,240,1.0,Graduate,No,Urban,0,Yes,1
+7686.84,312.9,150.53,180,1.0,Not Graduate,No,Urban,0,Yes,1
+3153.46,1129.41,52.33,180,1.0,Graduate,No,Urban,0,Yes,1
+4347.37,3008.07,116.98,360,1.0,Graduate,No,Semiurban,0,No,1
+6966.81,296.27,242.78,120,1.0,Graduate,No,Urban,1,Yes,1
+4999.82,553.02,29.68,120,1.0,Graduate,No,Urban,0,Yes,1
+4683.47,670.89,368.28,180,1.0,Graduate,No,Urban,1,No,0
+4715.42,559.09,36.35,360,1.0,Not Graduate,Yes,Rural,3+,Yes,1
+9175.0,2199.77,148.62,180,1.0,Graduate,No,Urban,0,Yes,1
+7282.49,782.76,53.85,120,1.0,Not Graduate,No,Rural,2,Yes,1
+4835.28,2241.16,160.52,240,1.0,Not Graduate,No,Semiurban,1,No,1
+6488.69,1379.67,219.07,120,1.0,Not Graduate,No,Semiurban,0,Yes,1
+2942.57,220.94,190.25,240,1.0,Graduate,Yes,Semiurban,2,No,0
+4351.3,953.7,54.92,300,0.0,Graduate,No,Rural,,No,1
+8783.26,2665.44,205.66,360,0.0,Not Graduate,No,Urban,0,No,0
+2456.39,1499.34,111.05,300,1.0,Not Graduate,No,Semiurban,0,Yes,1
+7322.44,1015.07,55.91,120,0.0,Not Graduate,No,Urban,0,No,1
+1751.14,3032.43,241.95,360,1.0,Graduate,No,Rural,0,Yes,0
+11249.35,501.83,326.72,120,1.0,Graduate,No,Semiurban,0,Yes,1
+4302.85,808.0,134.55,360,0.0,Not Graduate,No,Urban,0,Yes,0
+6699.71,2496.42,104.49,360,1.0,Graduate,Yes,Urban,2,Yes,1
+5901.36,2168.1,82.83,120,1.0,Graduate,No,Semiurban,2,No,1
+5998.73,461.5,184.19,120,1.0,Graduate,No,Urban,0,No,1
+6436.41,1883.99,210.5,360,1.0,Graduate,Yes,Rural,0,No,1
+2233.7,771.55,104.51,360,1.0,Graduate,No,Semiurban,0,No,1
+6054.71,136.0,267.92,120,1.0,Graduate,No,Semiurban,2,No,0
+5136.47,1031.7,176.57,120,1.0,Graduate,No,Semiurban,0,No,0
+4314.08,4527.6,133.76,180,,Graduate,Yes,Semiurban,0,Yes,1
+3815.01,2697.01,151.07,180,1.0,Graduate,No,Rural,0,Yes,1
+6123.19,1285.01,72.86,180,,Graduate,No,Rural,1,Yes,0
+3427.39,275.91,183.15,300,1.0,Not Graduate,Yes,Urban,0,Yes,0
+8713.97,142.22,,360,1.0,Graduate,No,Rural,0,Yes,1
+6916.62,1382.99,97.42,240,1.0,Graduate,No,Urban,1,No,1
+6290.27,1795.89,123.51,300,0.0,Not Graduate,Yes,Urban,1,No,0
+8553.22,2217.76,301.16,360,1.0,Not Graduate,No,Semiurban,1,Yes,1
+2055.09,2042.2,144.97,240,1.0,Graduate,No,Urban,0,Yes,0
+2894.78,2166.47,79.83,180,1.0,Graduate,No,Semiurban,2,Yes,1
+7051.97,1639.89,151.35,240,0.0,Graduate,No,Urban,0,Yes,1
+3921.47,2988.35,171.31,120,1.0,Graduate,No,Rural,0,Yes,1
+4159.64,860.81,227.63,120,1.0,Not Graduate,No,Semiurban,0,No,0
+2687.73,1367.08,126.71,360,1.0,Not Graduate,No,Urban,0,Yes,1
+3432.06,222.03,86.52,300,1.0,Not Graduate,Yes,Rural,0,Yes,1
+8799.48,845.16,340.72,180,1.0,Graduate,No,Rural,0,Yes,0
+6978.64,2646.68,151.52,360,1.0,Graduate,No,Semiurban,0,Yes,1
+6092.95,2118.0,80.11,180,1.0,Not Graduate,No,Semiurban,0,No,1
+4236.4,77.66,126.13,120,1.0,Graduate,No,Semiurban,1,No,1
+5922.28,4749.83,97.45,300,1.0,Graduate,No,Urban,0,Yes,1
+9138.82,1502.29,234.44,300,0.0,Not Graduate,Yes,Semiurban,3+,No,0
+3967.79,1523.71,170.49,120,0.0,Graduate,No,Rural,0,Yes,1
+5509.79,799.2,108.49,240,1.0,Graduate,No,Rural,0,No,1
+11558.98,957.79,210.57,300,1.0,Not Graduate,No,Semiurban,0,Yes,1
+7642.36,1489.7,120.87,240,1.0,Graduate,,Semiurban,1,No,1
+4264.81,2033.78,124.63,180,1.0,Graduate,No,Rural,1,Yes,1
+7371.52,1697.15,85.21,300,1.0,Graduate,No,Urban,3+,Yes,1
+2436.1,855.35,84.84,120,1.0,Graduate,No,Rural,0,Yes,1
+5409.25,602.68,329.43,240,1.0,Graduate,No,Rural,0,Yes,0
+7367.98,564.85,205.66,180,1.0,Graduate,No,Rural,1,No,0
+6644.54,2788.8,41.17,180,0.0,Graduate,No,Semiurban,1,Yes,1
+7336.63,2563.3,74.58,300,1.0,Not Graduate,No,Urban,3+,No,1
+8051.88,1902.6,66.01,300,1.0,Graduate,No,Urban,0,Yes,1
+6876.66,2775.1,132.39,360,1.0,Not Graduate,No,Semiurban,1,No,1
+6789.16,1208.19,102.49,360,0.0,Graduate,No,Rural,0,No,0
+6155.83,2413.19,257.61,300,1.0,Graduate,No,Semiurban,0,Yes,1
+3239.06,1973.64,107.66,360,1.0,Graduate,No,Semiurban,0,Yes,1
+8797.77,2458.39,312.68,120,1.0,Graduate,No,Urban,1,Yes,1
+5498.09,511.71,122.8,120,1.0,Not Graduate,No,Urban,1,No,1
+7558.94,1622.72,346.43,360,1.0,Graduate,No,Semiurban,0,No,0
+8401.46,1002.81,115.24,300,1.0,Graduate,No,Semiurban,0,Yes,1
+4365.95,103.97,116.44,120,1.0,Graduate,No,Urban,0,Yes,1
+4547.48,3095.6,203.4,180,1.0,Graduate,No,Urban,0,No,1
+4836.16,2568.22,,300,1.0,Graduate,No,Rural,0,Yes,1
+9526.8,1728.92,59.71,240,1.0,Graduate,No,Semiurban,0,No,1
+3586.31,637.61,134.04,240,1.0,Graduate,No,Rural,2,Yes,1
+10250.82,210.08,101.98,300,1.0,Graduate,No,Rural,0,Yes,1
+6125.14,101.7,98.26,360,0.0,Graduate,No,Rural,0,No,1
+6321.19,839.8,133.7,120,1.0,Graduate,No,Urban,3+,Yes,1
+8237.25,2188.88,109.97,120,0.0,Graduate,No,Rural,0,No,0
+5816.02,1011.59,140.99,300,,Graduate,No,Urban,2,Yes,0
+8841.03,1919.45,72.69,180,0.0,Not Graduate,No,Urban,,Yes,0
+4363.22,1988.4,51.66,360,0.0,Not Graduate,No,Urban,3+,No,0
+10105.54,2166.49,207.3,180,1.0,Not Graduate,No,Semiurban,0,Yes,1
+4522.7,166.6,223.26,300,0.0,Graduate,No,Rural,1,Yes,0
+10275.7,691.46,200.91,300,1.0,Not Graduate,No,Urban,0,No,1
+4579.85,1894.02,130.65,180,1.0,Graduate,No,Semiurban,3+,No,1
+4900.83,3553.45,105.54,240,1.0,Not Graduate,No,Semiurban,0,No,1
+3379.46,2908.05,91.19,300,1.0,Graduate,,Semiurban,0,No,1
+3836.13,1663.69,,360,1.0,Graduate,,Urban,0,Yes,1
+5510.57,3117.83,122.87,180,1.0,Graduate,Yes,Urban,,Yes,1
+6229.36,1654.31,220.53,240,1.0,Graduate,Yes,Urban,1,Yes,1
+8558.83,287.14,87.04,180,1.0,Not Graduate,No,Semiurban,0,No,1
+5063.39,2140.64,220.72,240,1.0,Not Graduate,No,Urban,0,No,1
+3164.66,2976.19,53.29,240,1.0,Not Graduate,No,Rural,0,Yes,1
+6650.96,4300.55,144.75,360,1.0,Graduate,Yes,Urban,0,No,1
+6042.67,819.53,160.17,300,0.0,Graduate,No,Urban,0,Yes,0
+6976.04,460.11,96.49,240,1.0,Graduate,No,Rural,3+,Yes,1
+4104.14,2418.09,70.02,300,1.0,Not Graduate,No,Urban,1,Yes,1
+4333.2,1812.91,193.8,360,,Graduate,Yes,Urban,3+,Yes,0
+4104.88,1695.75,131.16,300,1.0,Not Graduate,No,Urban,0,Yes,0
+9282.37,3147.33,398.56,120,1.0,Graduate,No,Urban,1,Yes,1
+10148.47,2411.53,,240,1.0,Graduate,No,Semiurban,0,No,1
+4246.93,1937.84,223.08,360,1.0,Not Graduate,No,Urban,0,Yes,0
+4286.99,911.5,25.42,180,0.0,Graduate,No,Rural,0,No,1
+7406.2,2277.29,87.99,360,1.0,Graduate,No,Rural,0,Yes,1
+10645.75,441.02,65.34,240,1.0,Graduate,No,Semiurban,3+,No,1
+11664.68,1650.83,36.09,360,1.0,Not Graduate,No,Urban,0,No,1
+4156.94,1298.6,125.78,180,,Graduate,No,Rural,2,No,0
+4653.89,271.39,191.4,120,1.0,Graduate,No,Semiurban,1,Yes,1
+6374.22,1816.74,73.99,240,0.0,Graduate,No,Urban,0,Yes,1
+6512.53,821.09,,240,0.0,Graduate,No,Semiurban,0,Yes,0
+5153.71,1784.84,77.5,360,1.0,Graduate,No,Urban,0,Yes,1
+3775.02,568.73,117.92,300,1.0,Graduate,No,Semiurban,0,Yes,1
+5514.56,2428.28,113.39,300,1.0,Not Graduate,Yes,Semiurban,2,Yes,1
+11659.1,3924.33,129.04,180,1.0,Not Graduate,No,Rural,3+,Yes,1
+4362.51,441.18,158.49,120,1.0,Graduate,No,Rural,0,No,1
+6200.39,568.02,127.4,120,1.0,Not Graduate,No,Semiurban,3+,Yes,1
+15036.68,367.49,196.72,360,0.0,Graduate,No,Urban,0,No,1
+4333.48,1124.24,74.78,360,1.0,Graduate,Yes,Urban,0,Yes,1
+7560.18,1764.82,110.89,300,1.0,Graduate,No,Urban,0,Yes,1
+11880.91,2181.14,171.67,120,1.0,Graduate,No,Urban,0,Yes,1
+7274.94,1626.91,148.12,120,1.0,Graduate,Yes,Urban,0,No,1
+8993.82,2134.57,294.5,120,1.0,Graduate,No,Rural,0,No,1
+8007.57,1262.8,76.57,180,1.0,Not Graduate,No,Semiurban,0,No,1
+7020.62,812.76,173.23,180,1.0,Graduate,No,Rural,0,Yes,1
+10001.43,581.68,90.57,360,1.0,Graduate,No,Urban,0,Yes,1
+7455.59,1157.89,85.15,300,1.0,Graduate,No,Semiurban,0,Yes,1
+5177.86,595.32,215.6,240,1.0,Graduate,No,Urban,0,Yes,1
+5989.0,1726.43,126.65,300,1.0,Graduate,No,Urban,1,No,1
+6611.11,604.41,146.83,180,1.0,Graduate,No,Semiurban,2,No,1
+4640.98,890.4,94.41,180,1.0,Not Graduate,No,Urban,0,Yes,1
+6110.14,2779.14,97.41,360,0.0,Not Graduate,,Rural,0,No,1
+5721.24,2961.27,51.04,240,1.0,Graduate,,Rural,1,Yes,1
+7445.48,2898.72,140.93,120,1.0,Graduate,Yes,Rural,0,Yes,1
+13287.94,1279.23,70.67,240,0.0,Not Graduate,No,Urban,1,Yes,0
+6271.67,841.4,119.07,240,1.0,Graduate,Yes,Rural,0,Yes,1
+10765.33,1920.36,196.61,240,1.0,Graduate,Yes,Urban,0,No,1
+7328.28,616.28,42.56,360,1.0,Graduate,No,Urban,0,Yes,1
+6097.81,2256.53,451.56,180,1.0,Graduate,No,Rural,0,No,0
+4520.6,777.29,84.18,120,0.0,Not Graduate,No,Rural,2,Yes,1
+6118.36,1119.82,120.87,240,1.0,Graduate,No,Urban,0,Yes,1
+5951.82,2291.6,146.74,120,1.0,Graduate,No,Urban,3+,Yes,1
+3974.09,198.28,82.63,240,1.0,Graduate,No,Urban,0,No,1
+4272.47,806.42,99.3,180,1.0,Graduate,Yes,Urban,3+,Yes,1
+6635.86,1753.4,219.1,120,1.0,Not Graduate,Yes,Rural,0,No,0
+10717.59,2032.44,186.05,300,1.0,Graduate,Yes,Urban,,Yes,1
+5431.28,1803.88,112.14,180,1.0,Graduate,Yes,Urban,1,Yes,1
+2622.55,1108.64,128.21,120,1.0,Not Graduate,No,Urban,0,Yes,0
+1615.23,2453.2,137.95,240,0.0,Graduate,No,Urban,2,Yes,1
+3347.92,563.71,169.43,240,1.0,Graduate,No,Urban,0,No,0
+7644.29,541.08,175.54,180,,Graduate,No,Semiurban,1,Yes,0
+2893.57,1740.97,,180,1.0,Graduate,No,Semiurban,0,Yes,1
+8179.8,505.33,102.77,240,0.0,Graduate,No,Semiurban,1,Yes,1
+7460.27,4013.37,135.69,120,1.0,Graduate,Yes,Rural,1,Yes,1
+5346.82,826.55,207.53,300,1.0,Graduate,No,Urban,2,No,1
+2503.24,2421.76,340.28,360,1.0,Not Graduate,No,Rural,0,No,0
+3991.05,424.12,133.75,180,0.0,Graduate,Yes,Urban,3+,No,0
+4997.63,3465.66,95.42,240,,Graduate,No,Semiurban,3+,Yes,0
+6563.11,1348.0,81.76,120,1.0,Graduate,No,Urban,2,Yes,1
+2941.85,807.35,173.9,180,1.0,Not Graduate,No,Rural,1,No,0
+10238.36,1047.59,49.62,120,0.0,Graduate,No,Rural,0,Yes,1
+6536.26,699.49,174.77,180,1.0,Not Graduate,No,Urban,0,No,1
+6869.45,1117.37,176.31,240,0.0,Graduate,No,Rural,3+,No,0
+7436.83,449.75,97.29,120,0.0,Not Graduate,No,Semiurban,3+,No,1
+9800.53,829.74,,240,1.0,Graduate,No,Urban,0,Yes,1
+6125.05,2389.85,114.1,120,1.0,Graduate,No,Semiurban,0,No,1
+7646.35,1561.58,58.14,180,1.0,Graduate,Yes,Semiurban,2,No,1
+4023.23,553.09,168.4,360,0.0,Not Graduate,,Rural,0,No,0
+11686.1,1148.2,160.87,360,1.0,Graduate,No,Urban,0,Yes,1
+5938.69,2984.16,101.47,300,0.0,Graduate,No,Semiurban,3+,Yes,1
+4013.55,912.72,337.63,300,1.0,Graduate,No,Semiurban,2,Yes,0
+4521.16,500.13,128.76,240,1.0,Not Graduate,,Urban,3+,Yes,0
+1991.1,1980.19,40.04,120,1.0,Not Graduate,No,Rural,0,Yes,1
+4507.42,113.04,212.92,300,1.0,Graduate,No,Semiurban,0,No,0
+1373.68,1066.74,188.75,180,0.0,Graduate,No,Urban,1,Yes,0
+7894.0,3161.01,199.86,360,,Graduate,No,Urban,0,Yes,1
+6776.9,1122.5,72.9,120,1.0,Not Graduate,No,Semiurban,0,Yes,1
+3448.73,2554.83,143.13,360,1.0,Not Graduate,No,Semiurban,2,Yes,1
+5477.23,493.55,127.64,120,1.0,Graduate,No,Semiurban,3+,No,1
+5590.67,1088.12,117.03,300,1.0,Graduate,No,Rural,0,No,1
+3101.92,1007.68,240.57,300,1.0,Not Graduate,No,Rural,,Yes,0
+5046.5,1905.15,129.68,240,0.0,Not Graduate,No,Urban,0,Yes,0
+5669.99,1404.63,103.36,120,1.0,Graduate,Yes,Urban,0,Yes,1
+4983.37,3445.83,102.81,180,,Graduate,No,Semiurban,0,Yes,1
+4011.61,871.08,69.77,300,1.0,Graduate,No,Urban,0,Yes,1
+3384.13,1391.87,136.19,240,1.0,Graduate,No,Rural,0,Yes,1
+4902.45,1038.42,249.73,300,1.0,Graduate,No,Urban,2,No,0
+4246.0,1316.25,107.87,360,1.0,Graduate,No,Urban,0,Yes,1
+7219.31,1227.0,147.21,300,1.0,Graduate,No,Semiurban,1,Yes,1
+10067.2,610.83,116.07,120,1.0,Graduate,No,Semiurban,1,No,1
+8355.17,2299.84,122.63,240,1.0,Graduate,No,Rural,1,No,1
+5756.01,756.15,192.95,120,1.0,Graduate,No,Urban,3+,No,1
+4084.79,710.55,69.25,180,0.0,Not Graduate,No,Urban,1,No,0
+8255.91,289.59,52.63,180,1.0,Graduate,No,Urban,3+,Yes,1
+7413.2,850.3,213.08,300,1.0,Graduate,No,Semiurban,0,Yes,1
+9756.33,747.66,95.87,240,1.0,Graduate,No,Rural,1,No,1
+6128.01,146.65,104.01,240,1.0,Not Graduate,Yes,Urban,0,No,1
+11413.19,1113.59,373.86,240,0.0,Not Graduate,No,Urban,3+,Yes,0
+6128.87,3343.92,188.16,240,1.0,Graduate,No,Urban,0,Yes,1
+4075.38,350.18,78.69,300,1.0,Not Graduate,No,Urban,0,Yes,1
+4436.95,1297.97,220.48,120,1.0,Graduate,No,Rural,1,No,0
+7067.63,1092.69,190.34,300,1.0,Not Graduate,No,Rural,0,Yes,1
+4240.57,2090.85,14.88,120,1.0,Graduate,No,Rural,,No,1
+11378.14,2199.79,138.77,360,1.0,Graduate,No,Semiurban,3+,No,1
+6808.94,5026.93,71.22,360,1.0,Graduate,No,Urban,3+,No,1
+5699.1,1603.98,122.5,120,1.0,Graduate,No,Urban,0,Yes,1
+5916.96,664.53,,300,1.0,Graduate,No,Urban,0,Yes,1
+4958.95,830.36,197.02,180,1.0,Not Graduate,Yes,Urban,1,Yes,0
+2292.63,903.39,,300,1.0,Not Graduate,No,Rural,1,No,0
+4438.5,774.36,116.19,180,,Graduate,No,Semiurban,1,Yes,0
+10751.44,3898.88,210.73,300,1.0,Graduate,No,Semiurban,1,Yes,1
+6202.23,2126.87,,240,1.0,Graduate,No,Urban,1,Yes,1
+8776.57,1893.39,137.87,240,0.0,Graduate,No,Rural,0,Yes,1
+8887.5,513.53,192.52,360,1.0,Graduate,No,Semiurban,,No,1
+5500.77,2184.43,189.6,360,0.0,Graduate,,Semiurban,0,No,0
+7466.94,2832.57,54.59,120,1.0,Not Graduate,No,Urban,0,Yes,1
+2426.93,1108.43,303.81,180,1.0,Graduate,,Semiurban,2,No,0
+10365.93,822.22,76.85,240,0.0,Graduate,,Urban,0,No,1
+9993.55,3502.72,407.42,300,1.0,Graduate,Yes,Rural,,No,1
+6980.78,733.52,195.38,120,0.0,Graduate,No,Urban,0,No,0
+6303.29,668.53,187.09,300,,Graduate,Yes,Semiurban,0,No,0
+5534.02,573.13,80.59,240,1.0,Not Graduate,No,Urban,0,Yes,1
+9223.36,1249.72,98.05,240,1.0,Graduate,No,Urban,1,Yes,1
+7848.13,1600.49,291.6,240,0.0,Graduate,No,Urban,0,No,0
+985.88,2576.93,272.77,240,0.0,Not Graduate,,Urban,1,Yes,0
+4712.01,1954.9,117.9,300,1.0,Graduate,No,Urban,2,Yes,1
+3170.07,1932.67,112.7,120,1.0,Not Graduate,No,Urban,0,Yes,1
+2869.63,3126.79,114.44,240,1.0,Graduate,,Semiurban,2,Yes,1
+9180.4,548.32,221.23,360,0.0,Graduate,No,Urban,2,Yes,0
+5479.25,328.42,210.61,120,1.0,Not Graduate,No,Semiurban,2,Yes,1
+6929.89,2022.94,156.15,360,1.0,Not Graduate,No,Urban,1,Yes,1
+5801.52,1204.82,138.57,300,1.0,Graduate,No,Rural,0,Yes,1
+2889.08,2583.28,117.19,240,,Graduate,No,Urban,0,No,1
+2456.46,1293.72,391.03,120,1.0,Not Graduate,No,Semiurban,,No,0
+4561.9,798.55,58.23,240,0.0,Graduate,Yes,Semiurban,0,Yes,1
+4743.94,2043.7,104.72,240,1.0,Graduate,No,Rural,1,Yes,1
+4742.54,1419.05,150.7,120,0.0,Not Graduate,No,Urban,,No,0
+4806.92,1294.58,51.5,240,1.0,Graduate,No,Rural,0,No,1
+12892.97,5633.87,94.52,240,,Not Graduate,Yes,Urban,1,Yes,1
+8717.89,2968.54,338.61,180,1.0,Not Graduate,No,Urban,0,No,1
+6242.1,2227.86,203.63,180,1.0,Graduate,No,Semiurban,0,No,1
+5416.43,1452.16,94.11,120,0.0,Not Graduate,,Rural,2,No,1
+5504.06,1360.58,92.57,120,1.0,Graduate,No,Rural,0,Yes,1
+7722.02,1043.75,58.49,240,1.0,Graduate,No,Semiurban,0,Yes,1
+5393.35,1562.88,101.28,360,1.0,Graduate,No,Semiurban,0,Yes,1
+8327.08,889.79,170.34,120,1.0,Not Graduate,No,Rural,0,Yes,1
+6547.08,443.77,155.75,240,0.0,Not Graduate,No,Semiurban,0,Yes,0
+12945.6,1282.48,104.16,360,1.0,Graduate,No,Urban,1,Yes,1
+5245.88,1656.96,76.22,180,1.0,Graduate,,Rural,2,No,1
+8991.97,2587.41,116.37,120,1.0,Not Graduate,Yes,Rural,2,Yes,1
+3313.68,671.96,115.03,240,,Graduate,No,Semiurban,0,Yes,0
+4133.65,1368.77,190.6,180,1.0,Graduate,No,Urban,1,No,1
+12171.41,1944.22,144.42,300,1.0,Graduate,No,Rural,2,Yes,1
+8171.83,1913.75,134.64,180,1.0,Not Graduate,Yes,Rural,0,Yes,1
+6985.74,3771.44,230.95,240,1.0,Not Graduate,Yes,Urban,0,Yes,1
+14426.56,1060.03,271.52,360,0.0,Not Graduate,No,Semiurban,2,No,0
+5451.96,622.61,154.79,300,1.0,Graduate,,Semiurban,2,No,1
+8982.52,1436.93,,300,1.0,Not Graduate,No,Semiurban,0,Yes,1
+9275.16,1104.22,120.64,300,0.0,Graduate,No,Semiurban,0,No,1
+10991.24,955.71,80.0,120,1.0,Not Graduate,No,Urban,0,Yes,1
+3122.98,853.79,198.22,240,0.0,Graduate,No,Urban,0,No,0
+5435.37,1661.77,179.21,300,0.0,Graduate,No,Rural,0,Yes,0
+6496.21,757.4,125.82,180,1.0,Graduate,No,Rural,0,Yes,1
+10911.3,2226.52,144.65,360,1.0,Graduate,No,Urban,1,Yes,1
+6859.89,2154.68,223.32,240,1.0,Not Graduate,No,Rural,1,Yes,0
+9284.02,1770.8,241.98,180,1.0,Not Graduate,No,Urban,2,No,1
+2982.42,547.43,26.13,120,0.0,Graduate,No,Semiurban,1,Yes,1
+4863.5,1608.03,90.73,300,1.0,Not Graduate,No,Urban,0,Yes,1
+9976.83,2704.13,125.61,180,1.0,Graduate,Yes,Urban,0,No,1
+5163.22,2337.03,69.69,240,1.0,Not Graduate,Yes,Rural,0,Yes,0
+5640.48,2117.41,146.62,180,1.0,Not Graduate,No,Urban,0,Yes,1
+10833.81,1353.45,93.35,120,0.0,Not Graduate,Yes,Semiurban,3+,No,1
+3678.86,1308.46,149.15,360,1.0,Graduate,No,Semiurban,1,No,1
+4101.56,3000.69,94.89,300,1.0,Graduate,,Rural,0,Yes,1
+2822.73,1642.84,97.09,240,0.0,Not Graduate,No,Rural,0,Yes,0
+11026.16,1657.7,148.57,300,1.0,Graduate,No,Urban,,Yes,1
+8646.82,6683.27,202.54,300,1.0,Not Graduate,Yes,Rural,0,Yes,1
+8550.04,1041.95,173.99,300,1.0,Not Graduate,No,Semiurban,0,Yes,1
+4799.44,130.02,126.17,180,,Graduate,No,Rural,0,Yes,0
+2714.98,1165.11,42.2,180,0.0,Not Graduate,No,Rural,0,No,1
+2325.92,1218.4,95.82,360,1.0,Not Graduate,No,Semiurban,0,Yes,1
+10009.5,1625.32,90.21,120,1.0,Graduate,Yes,Urban,1,No,1
+7192.71,1901.13,184.68,240,1.0,Graduate,No,Urban,1,Yes,1
+7806.75,163.36,139.19,180,0.0,Not Graduate,No,Rural,2,Yes,1
+6361.02,1928.52,141.85,300,1.0,Graduate,No,Semiurban,0,Yes,1
+3864.07,1274.93,82.05,120,0.0,Graduate,No,Semiurban,2,Yes,1
+4903.46,1079.96,246.83,240,1.0,Not Graduate,Yes,Semiurban,1,Yes,1
+3408.33,270.98,141.36,240,1.0,Graduate,No,Urban,0,No,1
+3198.68,3417.44,79.32,240,0.0,Not Graduate,No,Semiurban,0,No,1
+8333.8,945.36,82.51,240,1.0,Graduate,No,Semiurban,0,No,1
+2435.69,2136.96,151.92,360,,Graduate,No,Urban,0,Yes,0
+3419.7,663.45,77.65,240,1.0,Not Graduate,No,Semiurban,0,Yes,1
+5037.64,1676.61,90.85,120,1.0,Graduate,Yes,Urban,2,No,1
+5877.63,1093.48,67.77,180,1.0,Not Graduate,No,Rural,0,Yes,1
+2804.82,2092.23,183.92,120,1.0,Not Graduate,No,Rural,0,No,0
+2402.37,1064.99,78.68,300,1.0,Not Graduate,No,Rural,0,No,1
+6821.21,636.76,267.06,360,0.0,Graduate,No,Rural,0,No,0
+6200.74,1318.82,161.57,360,1.0,Graduate,No,Rural,2,Yes,1
+9932.83,1269.67,67.62,300,1.0,Not Graduate,No,Urban,3+,No,1
+5923.05,1598.33,173.2,120,0.0,Graduate,Yes,Urban,0,No,0
+7129.76,2532.64,247.04,120,1.0,Graduate,No,Urban,0,Yes,1
+3970.23,515.99,123.33,300,1.0,Graduate,No,Semiurban,2,No,0
+4051.35,2446.92,261.42,240,1.0,Graduate,No,Rural,0,Yes,0
+2954.82,445.08,163.12,240,1.0,Not Graduate,No,Semiurban,1,Yes,0
+3988.99,2037.28,93.4,180,,Not Graduate,No,Semiurban,3+,No,0
+4869.67,2081.28,341.29,120,1.0,Not Graduate,No,Semiurban,1,Yes,0
+9497.23,905.64,57.54,120,1.0,Graduate,No,Rural,0,Yes,1
+3701.66,693.18,107.95,300,1.0,Not Graduate,No,Semiurban,2,Yes,0
+13204.62,661.87,,300,1.0,Graduate,No,Rural,3+,Yes,1
+7408.84,1413.05,312.47,240,1.0,Graduate,No,Rural,1,Yes,1
+6742.64,2174.15,186.06,120,1.0,Graduate,No,Rural,0,No,1
+5714.34,1192.32,170.54,120,1.0,Not Graduate,No,Semiurban,3+,Yes,1
+5227.51,111.72,85.7,360,1.0,Not Graduate,No,Rural,3+,No,1
+4275.57,857.85,120.9,180,1.0,Not Graduate,No,Rural,3+,No,1
+2746.73,833.17,94.6,180,0.0,Not Graduate,No,Urban,0,Yes,0
+3764.31,1892.22,167.67,240,0.0,Not Graduate,,Semiurban,2,Yes,1
+11014.36,1960.41,227.61,120,0.0,Graduate,No,Urban,,Yes,0
+7208.26,1493.08,380.13,360,1.0,Not Graduate,No,Urban,0,No,0
+10970.79,2449.98,100.38,120,1.0,Graduate,No,Semiurban,0,Yes,1
+4223.4,2572.93,56.58,300,1.0,Graduate,No,Urban,,Yes,1
+3359.84,899.83,108.92,240,1.0,Graduate,No,Rural,2,No,1
+5688.82,649.18,212.18,180,1.0,Graduate,No,Urban,2,No,1
+3831.75,1256.5,79.96,120,1.0,Graduate,No,Urban,0,No,1
+6228.17,1490.92,128.54,240,1.0,Graduate,No,Rural,0,No,1
+2457.49,863.51,171.64,180,1.0,Graduate,No,Urban,0,Yes,0
+1858.59,7704.19,101.49,120,0.0,Not Graduate,No,Rural,2,No,0
+6626.71,3289.11,,360,1.0,Not Graduate,Yes,Semiurban,0,Yes,1
+11151.07,798.81,75.67,240,0.0,Graduate,No,Urban,1,Yes,1
+6757.97,536.07,235.5,120,1.0,Graduate,No,Semiurban,1,Yes,1
+7175.62,746.15,113.31,180,0.0,Graduate,Yes,Urban,3+,Yes,0
+5799.35,2603.49,142.35,180,1.0,Graduate,No,Rural,0,Yes,1
+6050.61,2645.59,43.32,360,0.0,Graduate,No,Urban,1,Yes,1
+2676.54,3315.2,69.8,240,1.0,Not Graduate,No,Semiurban,3+,Yes,1
+3901.5,632.53,208.66,240,1.0,Graduate,No,Rural,,Yes,0
+9454.35,1887.01,100.72,120,1.0,Graduate,No,Rural,0,No,1
+3218.85,684.54,77.83,180,1.0,Graduate,No,Semiurban,0,Yes,1
+4819.17,3782.15,53.89,180,0.0,Graduate,No,Semiurban,2,Yes,0
+9370.08,651.76,233.29,360,0.0,Graduate,No,Urban,0,No,0
+5975.46,428.9,182.04,360,1.0,Graduate,No,Urban,1,Yes,1
+6112.75,508.57,176.06,240,1.0,Not Graduate,No,Rural,1,No,1
+4836.29,1323.19,279.04,180,1.0,Graduate,No,Semiurban,3+,No,0
+7643.5,2153.21,108.01,120,0.0,Graduate,No,Semiurban,0,Yes,0
+8464.18,2059.19,56.98,300,1.0,Graduate,No,Urban,1,No,1
+3799.6,528.83,132.45,120,1.0,Graduate,Yes,Urban,0,No,0
+2809.38,983.78,305.56,360,1.0,Graduate,No,Rural,0,Yes,0
+2061.3,883.45,133.86,120,1.0,Graduate,No,Semiurban,0,No,0
+7022.78,461.6,224.66,180,1.0,Graduate,No,Semiurban,2,No,1
+6668.92,866.51,58.28,240,1.0,Graduate,Yes,Semiurban,2,Yes,1
+14867.38,3223.86,84.73,300,1.0,Graduate,No,Semiurban,0,No,1
+5814.82,403.88,202.47,240,1.0,Graduate,,Urban,0,Yes,0
+5347.54,1563.8,140.87,300,1.0,Graduate,No,Urban,1,No,1
+6322.15,3272.17,,300,1.0,Graduate,No,Urban,1,No,1
+6476.02,3163.71,223.12,180,1.0,Graduate,No,Rural,1,No,1
+5158.59,3895.46,201.12,180,1.0,Graduate,No,Semiurban,3+,Yes,1
+3860.46,1674.09,142.82,360,1.0,Graduate,No,Urban,2,Yes,1
+5673.37,1850.83,26.38,360,,Graduate,No,Semiurban,,No,1
+5576.39,879.77,,300,0.0,Graduate,No,Urban,0,No,0
+5535.37,395.26,160.59,360,0.0,Graduate,No,Rural,1,No,0
+7998.64,1190.78,44.05,180,0.0,Graduate,No,Urban,2,No,1
+5626.88,2816.75,157.85,360,1.0,Not Graduate,,Rural,0,Yes,1
+2841.25,109.16,228.17,300,,Not Graduate,Yes,Semiurban,1,No,0
+4163.91,912.63,129.43,240,1.0,Not Graduate,No,Urban,0,Yes,1
+5129.16,1976.97,72.9,120,0.0,Not Graduate,No,Urban,3+,Yes,0
+5748.14,1336.59,28.75,360,1.0,Not Graduate,No,Urban,2,Yes,1
+7088.41,3049.8,159.44,180,1.0,Not Graduate,No,Semiurban,0,No,1
+5768.81,2627.53,47.53,240,1.0,Graduate,No,Rural,,No,1
+1881.39,347.08,175.33,180,1.0,Graduate,No,Rural,0,Yes,0
+3013.04,1420.73,298.18,360,1.0,Graduate,No,Urban,2,Yes,0
+7303.6,713.82,86.92,300,0.0,Graduate,No,Semiurban,2,No,1
+5064.72,705.95,114.81,120,1.0,Not Graduate,Yes,Rural,1,Yes,1
+5994.3,375.38,306.71,120,,Graduate,No,Rural,,Yes,0
+4770.84,1597.12,137.66,240,1.0,Not Graduate,No,Rural,0,Yes,1
+4155.64,3091.49,101.26,120,1.0,Graduate,No,Rural,0,No,1
+4851.93,1700.2,212.17,300,0.0,Graduate,Yes,Rural,0,No,0
+6026.65,351.63,104.27,180,0.0,Graduate,No,Urban,0,Yes,1
+5607.9,1280.83,83.73,300,1.0,Graduate,,Urban,0,Yes,1
+8439.8,1923.34,173.98,240,1.0,Graduate,Yes,Urban,0,Yes,1
+2565.31,1209.96,220.69,240,,Not Graduate,Yes,Rural,1,Yes,0
+2751.45,1678.66,22.93,120,1.0,Not Graduate,,Rural,2,Yes,1
+5037.32,764.32,83.4,300,1.0,Not Graduate,No,Rural,0,No,0
+7124.17,1104.41,143.56,180,0.0,Graduate,No,Urban,1,No,0
+7807.48,1051.76,117.47,300,1.0,Not Graduate,No,Rural,,No,1
+4234.52,3466.9,127.53,180,1.0,Graduate,No,Urban,0,No,1
+1210.77,539.47,73.31,180,1.0,Graduate,No,Rural,3+,Yes,0
+4299.97,130.99,180.67,300,0.0,Not Graduate,No,Urban,0,Yes,0
+6678.31,3323.84,266.51,360,0.0,Graduate,No,Semiurban,0,Yes,0
+5560.41,1456.57,82.33,300,1.0,Graduate,No,Rural,0,Yes,1
+7239.93,439.32,180.59,180,1.0,Graduate,,Rural,0,Yes,1
+9309.83,2475.37,209.73,240,1.0,Not Graduate,No,Urban,1,Yes,0
+5199.02,2005.92,143.02,240,1.0,Graduate,No,Rural,0,Yes,1
+4527.69,3836.79,176.75,120,1.0,Graduate,No,Urban,,Yes,1
+3605.23,1542.3,87.71,240,0.0,Graduate,No,Urban,2,Yes,1
+2743.35,5643.97,259.04,360,0.0,Not Graduate,Yes,Semiurban,,Yes,0
+2372.17,1218.25,221.53,180,1.0,Not Graduate,Yes,Semiurban,0,Yes,0
+4038.47,2008.53,234.12,300,1.0,Graduate,No,Rural,3+,Yes,0
+8751.44,2211.3,66.28,300,1.0,Graduate,No,Rural,0,No,1
+7547.63,941.82,165.58,360,1.0,Graduate,No,Urban,2,Yes,1
+4428.02,917.73,91.31,240,1.0,Graduate,No,Urban,3+,No,1
+13260.54,2242.44,,180,1.0,Not Graduate,No,Urban,0,Yes,1
+4171.99,402.81,83.31,240,1.0,Graduate,No,Urban,0,Yes,1
+9697.69,709.7,145.99,120,1.0,Graduate,No,Rural,0,Yes,1
+10701.56,1192.44,36.4,240,1.0,Not Graduate,,Semiurban,2,Yes,1
+6879.02,3759.02,145.6,120,,Graduate,No,Rural,0,Yes,1
+4020.48,2243.49,,300,1.0,Not Graduate,No,Rural,2,No,1
+4705.36,1414.03,169.87,180,1.0,Not Graduate,No,Rural,3+,Yes,1
+6092.52,871.55,119.32,120,1.0,Not Graduate,No,Semiurban,2,Yes,1
+2783.45,4750.09,105.93,240,1.0,Graduate,No,Rural,,Yes,1
+3440.03,1274.42,273.48,240,0.0,Graduate,No,Semiurban,1,Yes,0
+3300.9,709.1,353.21,300,1.0,Not Graduate,No,Urban,3+,No,0
+7109.54,5338.78,55.54,360,0.0,Graduate,No,Rural,0,No,1
+9270.35,421.56,107.77,360,1.0,Graduate,No,Urban,1,Yes,1
+7678.14,3155.14,195.0,240,1.0,Graduate,No,Urban,1,Yes,1
+8599.23,1348.37,155.9,360,1.0,Graduate,No,Urban,,Yes,1
+3858.34,2239.77,189.64,180,1.0,Not Graduate,Yes,Rural,0,Yes,1
+4804.48,1970.32,123.87,360,0.0,Graduate,Yes,Urban,1,Yes,0
+4974.61,2217.56,226.1,180,0.0,Graduate,Yes,Rural,0,Yes,0
+6866.88,5650.06,142.75,240,0.0,Not Graduate,No,Urban,0,Yes,0
+4091.97,5102.78,160.58,240,1.0,Not Graduate,Yes,Rural,0,Yes,1
+8366.03,742.42,66.78,240,1.0,Graduate,No,Rural,3+,Yes,1
+10570.19,1918.08,135.33,300,1.0,Graduate,Yes,Rural,0,Yes,1
+7022.31,238.01,196.06,360,1.0,Graduate,No,Urban,2,Yes,1
+4706.21,2384.43,151.53,120,1.0,Graduate,No,Rural,0,Yes,1
+3694.07,2773.67,319.01,120,0.0,Not Graduate,No,Urban,0,Yes,0
+3304.73,133.52,,240,0.0,Graduate,No,Semiurban,0,Yes,0
+1892.82,1310.71,165.68,360,1.0,Graduate,No,Urban,1,Yes,0
+5045.8,2236.94,142.33,180,1.0,Graduate,No,Urban,2,Yes,1
+4912.63,1729.89,126.03,120,1.0,Graduate,No,Rural,2,No,1
+8139.88,430.21,199.11,240,1.0,Graduate,No,Urban,2,Yes,1
+4220.4,478.07,121.5,120,1.0,Graduate,No,Semiurban,0,No,1
+5177.85,1195.33,64.36,120,,Not Graduate,No,Rural,1,Yes,0
+6364.94,941.71,267.33,120,1.0,Graduate,No,Urban,0,No,0
+6971.61,1016.2,92.84,240,1.0,Not Graduate,Yes,Urban,0,Yes,1
+7729.2,372.52,53.87,240,1.0,Graduate,Yes,Rural,2,No,1
+6082.49,1366.02,176.03,300,1.0,Graduate,No,Rural,2,No,1
+2866.07,3778.13,284.33,300,0.0,Graduate,No,Urban,0,Yes,0
+6701.32,448.77,178.14,300,1.0,Graduate,No,Urban,3+,Yes,1
+4075.51,1119.08,248.43,120,0.0,Graduate,No,Rural,2,Yes,0
+9462.4,2067.12,78.21,360,1.0,Graduate,No,Rural,0,No,1
+5655.32,285.71,64.9,240,1.0,Not Graduate,No,Semiurban,0,Yes,1
+6247.58,1376.43,107.56,300,1.0,Not Graduate,Yes,Semiurban,3+,Yes,1
+15414.14,2716.97,217.81,360,1.0,Graduate,No,Semiurban,1,Yes,1
+7788.69,547.9,170.18,300,1.0,Graduate,No,Rural,0,Yes,1
+6647.33,1478.7,176.54,300,1.0,Not Graduate,Yes,Rural,1,Yes,1
+5248.69,2584.93,138.4,360,1.0,Graduate,No,Rural,1,Yes,1
+2988.06,5463.67,108.69,300,1.0,Not Graduate,No,Urban,0,Yes,1
+5075.44,1422.54,141.64,120,0.0,Not Graduate,Yes,Rural,1,Yes,0
+3671.89,723.79,119.28,120,0.0,Graduate,No,Urban,0,No,1
+11140.12,729.18,104.66,120,1.0,Graduate,No,Rural,,No,1
+6686.68,350.51,158.06,180,0.0,Graduate,No,Rural,3+,Yes,0
+9310.05,3981.29,113.33,300,,Not Graduate,No,Urban,3+,No,0
+4163.33,2478.61,148.98,180,1.0,Graduate,No,Rural,1,Yes,1
+3801.79,477.95,,240,1.0,Not Graduate,No,Rural,3+,Yes,0
+7454.25,687.79,142.72,360,0.0,Graduate,No,Rural,,No,1
+3600.03,1404.88,112.96,240,1.0,Graduate,Yes,Semiurban,0,No,1
+4540.8,2703.06,255.07,180,1.0,Graduate,No,Rural,3+,No,0
+11375.73,1921.49,52.42,120,1.0,Graduate,No,Urban,0,Yes,1
+4626.6,1790.88,137.32,300,1.0,Graduate,No,Urban,0,Yes,1
+2669.17,1552.63,197.24,300,1.0,Graduate,No,Urban,1,Yes,0
+2163.32,503.44,121.79,120,1.0,Graduate,No,Rural,0,Yes,0
+2503.04,1418.84,110.93,300,1.0,Graduate,No,Urban,0,Yes,1
+9552.05,1292.55,196.9,360,0.0,Graduate,No,Semiurban,2,Yes,0
+4287.78,345.33,168.08,360,0.0,Not Graduate,,Urban,0,Yes,0
+15193.81,3915.82,174.46,360,0.0,Graduate,,Rural,3+,Yes,1
+10624.3,812.5,104.78,240,1.0,Graduate,,Semiurban,0,Yes,1
+12576.25,355.34,97.81,120,1.0,Not Graduate,No,Urban,3+,Yes,1
+8696.25,931.7,149.07,360,1.0,Not Graduate,No,Semiurban,0,Yes,1
+7280.72,1084.57,205.07,180,1.0,Graduate,No,Urban,1,Yes,1
+3735.5,1262.7,59.63,360,0.0,Graduate,No,Rural,0,Yes,1
+5591.26,1070.14,124.07,240,1.0,Not Graduate,No,Semiurban,1,No,1
+7606.17,1318.65,100.18,180,0.0,Not Graduate,Yes,Urban,0,Yes,0
+8459.41,1493.88,131.88,120,1.0,Not Graduate,No,Urban,0,No,1
+3131.17,1436.94,188.01,120,0.0,Graduate,No,Semiurban,0,Yes,0
+5112.83,1781.34,82.43,360,1.0,Graduate,No,Semiurban,1,Yes,1
+5388.39,1858.8,,180,,Graduate,No,Semiurban,3+,Yes,0
+5290.29,1892.41,106.67,180,1.0,Not Graduate,No,Semiurban,0,Yes,0
+3342.48,2236.76,221.11,360,1.0,Graduate,No,Urban,1,Yes,1
+11912.55,738.49,,360,1.0,Graduate,No,Urban,2,Yes,1
+5033.17,761.93,203.65,300,1.0,Not Graduate,Yes,Urban,0,Yes,0
+3462.89,2711.53,63.38,300,1.0,Graduate,Yes,Rural,0,Yes,1
+12043.78,955.23,144.03,360,0.0,Graduate,,Semiurban,0,No,1
+10628.8,1209.05,179.46,240,1.0,Graduate,,Urban,0,Yes,1
+5973.22,1126.72,86.38,300,1.0,Graduate,No,Semiurban,0,Yes,1
+2152.85,5335.5,32.38,360,1.0,Graduate,No,Semiurban,0,No,1
+4476.69,632.63,101.97,180,1.0,Graduate,No,Urban,0,No,1
+2399.85,621.97,132.62,300,1.0,Graduate,No,Semiurban,2,No,0
+7039.71,1322.14,,240,1.0,Graduate,No,Semiurban,2,Yes,1
+4329.48,1152.05,96.87,120,1.0,Graduate,No,Semiurban,2,No,1
+5528.98,473.57,198.38,180,1.0,Graduate,No,Semiurban,1,No,1
+11565.07,1240.6,232.28,240,1.0,Graduate,No,Semiurban,0,Yes,1
+4179.46,1349.95,225.53,240,1.0,Graduate,No,Urban,0,Yes,0
+6905.22,877.94,164.58,240,,Graduate,No,Urban,0,No,0
+7829.91,1183.75,175.78,180,1.0,Graduate,No,Semiurban,1,No,1
+9420.72,688.28,78.56,240,1.0,Graduate,No,Semiurban,3+,Yes,1
+5344.36,474.67,126.35,120,1.0,Graduate,No,Semiurban,0,Yes,1
+5088.44,949.32,,300,1.0,Graduate,No,Rural,0,No,1
+5033.18,547.0,151.8,180,1.0,Graduate,No,Semiurban,1,Yes,1
+6607.32,390.22,150.46,240,1.0,Not Graduate,No,Rural,2,Yes,1
+10429.16,189.16,132.79,360,0.0,Graduate,No,Rural,,No,1
+4926.16,1572.15,163.63,300,1.0,Graduate,Yes,Rural,0,No,1
+1373.31,923.46,147.11,180,1.0,Graduate,No,Urban,2,No,0
+8218.54,2722.4,146.94,360,1.0,Not Graduate,No,Rural,0,Yes,1
+5775.46,987.44,89.57,360,1.0,Graduate,No,Semiurban,1,Yes,1
+7046.77,1566.57,68.64,240,1.0,Graduate,No,Semiurban,2,No,1
+2447.55,778.86,152.18,180,1.0,Graduate,No,Urban,3+,Yes,1
+4337.45,1291.14,104.35,240,0.0,Graduate,No,Urban,0,No,1
+7921.62,190.98,91.85,120,1.0,Not Graduate,No,Semiurban,0,Yes,1
+2937.21,937.81,181.75,360,1.0,Graduate,Yes,Urban,0,Yes,0
+6898.24,636.28,127.06,120,1.0,Not Graduate,Yes,Urban,1,Yes,1
+5508.11,2536.07,248.98,240,0.0,Graduate,No,Rural,1,Yes,0
+3903.42,1493.72,172.25,300,1.0,Graduate,No,Rural,3+,Yes,1
+3751.25,2298.28,86.56,360,1.0,Graduate,No,Urban,0,Yes,1
+3357.88,2925.75,182.85,300,1.0,Graduate,No,Semiurban,1,Yes,1
+5761.42,876.07,159.77,180,1.0,Graduate,No,Rural,0,Yes,1
+6069.95,1447.11,84.78,360,1.0,Graduate,No,Semiurban,,No,1
+4701.42,500.84,97.69,120,0.0,Graduate,No,Urban,0,Yes,1
+3255.14,1741.26,178.6,300,1.0,Not Graduate,No,Semiurban,0,No,0
+6809.64,1924.92,45.96,180,,Graduate,No,Semiurban,2,Yes,1
+8285.3,1656.98,35.49,360,1.0,Graduate,No,Semiurban,0,Yes,1
+7363.26,875.25,142.77,180,1.0,Graduate,No,Semiurban,0,Yes,1
+12806.15,4156.57,137.43,120,1.0,Graduate,No,Urban,0,No,1
+5139.13,1347.27,149.21,360,1.0,Graduate,No,Urban,0,Yes,1
+9973.67,503.63,137.63,180,1.0,Not Graduate,Yes,Rural,0,Yes,1
+4086.83,2054.26,162.59,240,1.0,Not Graduate,No,Rural,2,Yes,0
+3773.24,2587.56,233.84,360,1.0,Graduate,No,Rural,3+,No,0
+5924.05,513.03,131.34,360,0.0,Graduate,,Rural,0,No,0
+10955.71,1085.18,56.82,360,1.0,Graduate,No,Semiurban,2,Yes,1
+4877.09,348.03,42.56,360,1.0,Not Graduate,No,Rural,0,Yes,1
+2446.59,3000.92,109.22,240,1.0,Graduate,No,Rural,0,No,1
+8215.4,1230.74,110.72,120,0.0,Graduate,No,Semiurban,1,Yes,1
+5400.64,638.8,62.52,240,1.0,Not Graduate,No,Urban,0,Yes,1
+6410.71,2610.32,31.27,240,1.0,Not Graduate,No,Rural,0,Yes,1
+3868.47,1319.64,105.03,180,1.0,Graduate,No,Urban,0,No,1
+5898.79,2371.24,283.61,300,1.0,Not Graduate,No,Rural,0,No,0
+2637.8,1820.79,159.28,300,1.0,Graduate,No,Urban,0,Yes,0
+11995.09,563.93,152.4,180,0.0,Graduate,No,Rural,0,Yes,0
+8892.33,850.86,119.92,240,0.0,Graduate,No,Urban,0,No,0
+5777.75,654.58,109.12,180,1.0,Not Graduate,,Urban,1,Yes,1
+8114.29,471.68,167.3,360,1.0,Graduate,No,Rural,0,Yes,1
+4091.91,260.03,66.82,180,1.0,Graduate,No,Urban,0,Yes,1
+8716.77,4703.05,320.05,180,0.0,Not Graduate,,Rural,0,No,1
+4776.22,1634.94,69.71,360,1.0,Graduate,No,Rural,2,Yes,1
+4617.44,1812.63,174.81,300,1.0,Not Graduate,Yes,Semiurban,0,No,1
+3471.02,2809.2,73.38,360,1.0,Graduate,No,Rural,2,Yes,1
+6771.43,843.74,139.38,120,1.0,Graduate,No,Rural,0,Yes,1
+5663.02,374.82,184.09,180,1.0,Graduate,No,Rural,3+,Yes,1
+10116.59,2229.77,50.4,180,1.0,Not Graduate,Yes,Rural,0,No,1
+3272.76,438.45,77.95,300,1.0,Graduate,No,Semiurban,0,Yes,1
+6785.29,2193.27,80.83,240,1.0,Graduate,No,Semiurban,0,Yes,1
+9276.45,318.26,113.96,360,1.0,Graduate,No,Semiurban,1,Yes,1
+15352.52,408.16,148.18,240,1.0,Not Graduate,No,Semiurban,1,No,1
+6119.17,774.78,286.46,120,1.0,Graduate,No,Urban,0,No,0
+4733.47,2136.4,97.22,360,1.0,Graduate,No,Rural,0,Yes,1
+6048.15,3801.36,277.44,120,1.0,Graduate,No,Semiurban,1,Yes,1
+9757.09,1810.56,156.5,120,0.0,Not Graduate,No,Rural,3+,Yes,0
+9755.28,800.9,68.37,120,1.0,Graduate,No,Semiurban,3+,Yes,1
+5299.47,2511.96,120.21,360,1.0,Graduate,No,Rural,1,No,1
+9679.96,308.17,57.4,360,1.0,Not Graduate,No,Urban,0,Yes,1
+5540.93,592.07,109.25,300,1.0,Not Graduate,Yes,Semiurban,0,Yes,1
+8074.01,1417.22,105.31,180,1.0,Graduate,No,Urban,2,Yes,1
+7140.22,2280.62,140.55,240,1.0,Not Graduate,No,Urban,2,Yes,1
+4644.6,1129.22,175.1,240,1.0,Graduate,Yes,Rural,3+,Yes,0
+3533.03,1035.78,125.09,120,1.0,Graduate,No,Semiurban,1,Yes,0
+9384.92,1084.86,72.83,360,0.0,Graduate,No,Urban,2,No,1
+10541.9,2792.27,344.73,360,0.0,Graduate,,Rural,2,Yes,0
+6713.14,693.05,248.47,120,0.0,Not Graduate,No,Rural,1,Yes,0
+5537.51,556.42,295.58,180,1.0,Graduate,No,Rural,2,Yes,0
+3065.91,1071.31,118.84,240,0.0,Graduate,No,Urban,0,No,0
+9277.52,3056.5,,300,1.0,Graduate,No,Rural,1,Yes,1
+6366.93,763.61,115.45,180,1.0,Graduate,Yes,Rural,3+,Yes,1
+4955.3,1082.15,141.12,360,1.0,Graduate,No,Rural,0,Yes,1
+8175.93,302.8,144.93,120,1.0,Graduate,No,Urban,1,Yes,1
+2785.32,1118.29,63.09,240,0.0,Graduate,No,Rural,0,No,0
+3386.52,1577.49,110.33,120,1.0,Not Graduate,No,Urban,2,No,1
+4020.41,439.11,212.42,360,,Graduate,No,Rural,1,No,0
+7040.63,2795.8,203.39,120,1.0,Graduate,No,Urban,3+,Yes,1
+6078.55,1562.54,109.27,240,0.0,Graduate,No,Urban,1,Yes,0
+7411.8,866.9,146.32,120,,Graduate,No,Semiurban,0,Yes,1
+8997.36,1571.17,113.62,240,0.0,Not Graduate,No,Semiurban,0,Yes,1
+7530.71,1887.3,178.43,120,1.0,Not Graduate,No,Semiurban,2,Yes,1
+12109.97,220.57,50.14,120,1.0,Graduate,Yes,Urban,,No,1
+8988.05,1615.79,167.53,240,1.0,Graduate,No,Rural,1,Yes,1
+5293.7,2984.51,256.65,120,1.0,Graduate,No,Rural,0,Yes,1
+4323.74,684.56,89.04,180,1.0,Graduate,No,Urban,2,Yes,1
+5368.57,882.33,239.56,300,1.0,Graduate,,Rural,0,Yes,0
+7647.78,1005.94,150.03,180,1.0,Not Graduate,No,Urban,3+,Yes,1
+4545.25,2298.36,124.93,300,1.0,Not Graduate,Yes,Rural,1,Yes,1
+7741.85,514.23,108.82,180,1.0,Graduate,No,Urban,0,No,1
+7351.48,1825.78,243.7,300,1.0,Not Graduate,No,Semiurban,1,No,1
+3508.24,1021.17,113.82,120,1.0,Not Graduate,No,Semiurban,3+,Yes,0
+8913.28,3918.99,275.57,240,1.0,Not Graduate,Yes,Rural,2,Yes,1
+6607.1,1069.18,260.02,240,1.0,Not Graduate,No,Rural,0,Yes,1
+11844.47,107.23,100.76,360,1.0,Graduate,No,Rural,3+,No,1
+5549.81,2073.0,118.25,300,1.0,Graduate,No,Rural,0,No,1
+4850.26,1759.91,41.13,360,1.0,Not Graduate,No,Semiurban,0,Yes,1
+3288.57,1513.99,127.04,360,1.0,Not Graduate,No,Semiurban,1,No,1
+3262.97,2929.97,135.27,300,0.0,Not Graduate,No,Urban,0,Yes,0
+8442.37,258.29,223.53,240,1.0,Graduate,No,Rural,0,No,1
+11307.88,600.08,266.94,300,0.0,Graduate,No,Semiurban,1,Yes,0
+5333.58,1286.12,186.77,120,1.0,Graduate,No,Urban,,Yes,1
+5173.67,1454.68,214.55,360,1.0,Graduate,No,Urban,0,No,0
+5783.57,1146.35,118.2,360,1.0,Graduate,No,Urban,1,Yes,0
+9184.19,307.67,65.42,300,0.0,Graduate,No,Semiurban,1,No,1
+3523.61,889.47,149.89,360,1.0,Graduate,No,Urban,1,Yes,1
+6240.93,3739.72,221.68,240,1.0,Graduate,No,Rural,2,Yes,1
+8527.49,491.38,22.68,360,,Graduate,No,Urban,0,No,1
+7002.01,1264.46,138.57,300,1.0,Graduate,No,Urban,2,Yes,1
+1109.0,1830.65,44.77,240,1.0,Graduate,Yes,Semiurban,2,Yes,1
+7547.47,2252.45,85.12,240,1.0,Graduate,No,Urban,1,Yes,1
+7032.47,2066.03,141.4,360,1.0,Not Graduate,,Semiurban,0,No,1
+9969.03,836.73,,300,1.0,Graduate,No,Semiurban,0,No,1
+10905.5,597.76,,360,1.0,Graduate,Yes,Rural,0,Yes,1
+9747.02,3939.51,180.75,120,1.0,Not Graduate,No,Urban,1,Yes,1
+5797.83,2406.16,149.15,120,1.0,Graduate,Yes,Rural,0,Yes,1
+2389.17,1357.43,87.97,240,1.0,Not Graduate,No,Rural,0,Yes,1
+13323.43,3271.98,163.99,360,1.0,Graduate,No,Urban,1,No,1
+5156.31,377.11,64.39,120,1.0,Not Graduate,No,Urban,,No,1
+5713.79,111.77,,180,1.0,Graduate,No,Semiurban,0,Yes,1
+11243.55,1442.41,241.43,120,1.0,Not Graduate,No,Urban,3+,Yes,1
+3887.38,1493.6,143.41,360,1.0,Not Graduate,No,Semiurban,0,No,1
+2827.77,342.47,149.19,360,1.0,Graduate,No,Rural,0,Yes,0
+4559.21,2346.73,109.17,120,1.0,Graduate,No,Rural,1,No,1
+3989.99,178.21,52.34,360,0.0,Graduate,No,Semiurban,0,Yes,1
+2688.28,1681.61,115.81,360,1.0,Graduate,No,Urban,3+,No,1
+5387.32,1964.87,198.31,180,1.0,Graduate,No,Urban,0,Yes,0
+5816.44,1429.64,158.77,240,1.0,Not Graduate,No,Semiurban,0,No,1
+2607.67,294.62,66.58,360,1.0,Graduate,,Rural,1,Yes,1
+4836.07,2909.09,43.33,300,0.0,Graduate,No,Semiurban,1,Yes,1
+3867.73,860.11,87.41,240,1.0,Not Graduate,No,Urban,3+,Yes,1
+2009.85,862.39,116.42,240,1.0,Graduate,No,Urban,0,No,1
+5903.51,726.65,120.78,300,1.0,Graduate,No,Semiurban,0,Yes,1
+6171.05,2116.02,121.61,120,1.0,Not Graduate,No,Urban,0,No,1
+3868.11,826.79,130.87,180,1.0,Not Graduate,Yes,Rural,1,No,0
+8878.08,448.68,161.41,360,1.0,Graduate,No,Semiurban,1,Yes,1
+5655.43,2536.55,105.27,120,1.0,Not Graduate,Yes,Rural,3+,No,1
+3957.02,1241.47,77.13,300,1.0,Graduate,No,Rural,1,No,1
+2521.18,2597.17,170.73,180,1.0,Graduate,No,Semiurban,3+,Yes,1
+6321.41,1312.68,200.66,180,1.0,Graduate,Yes,Semiurban,3+,Yes,1
+7025.0,684.91,96.51,180,1.0,Graduate,No,Urban,,No,1
+4438.78,212.25,321.14,300,1.0,Graduate,Yes,Urban,0,No,0
+5989.22,1446.99,261.99,120,0.0,Graduate,No,Semiurban,0,No,0
+10905.27,1007.69,69.34,360,1.0,Not Graduate,No,Semiurban,0,No,1
+8261.44,2177.5,45.33,180,0.0,Graduate,No,Urban,0,Yes,1
+1668.99,795.16,119.07,180,1.0,Not Graduate,No,Urban,0,No,0
+3934.96,1718.44,149.68,120,1.0,Graduate,No,Urban,0,Yes,0
+5266.59,1272.28,318.8,180,1.0,Not Graduate,No,Semiurban,0,Yes,0
+5801.59,633.64,313.49,180,,Graduate,No,Semiurban,0,Yes,0
+6048.68,849.0,180.96,300,0.0,Graduate,No,Urban,0,Yes,1
+6825.54,368.69,106.42,240,0.0,Graduate,No,Rural,0,Yes,1
+5348.3,4120.08,228.34,120,1.0,Not Graduate,No,Rural,0,Yes,0
+5649.01,1691.84,139.04,120,1.0,Not Graduate,No,Urban,0,Yes,1
+8452.02,344.19,60.94,120,1.0,Graduate,No,Semiurban,2,Yes,1
+6377.77,3982.34,62.31,300,0.0,Graduate,No,Semiurban,0,No,1
+3127.59,485.09,106.8,300,1.0,Graduate,No,Rural,2,Yes,1
+5886.16,783.75,209.73,360,1.0,Not Graduate,No,Urban,1,Yes,0
+5273.36,1066.76,72.73,300,1.0,Not Graduate,No,Rural,0,No,1
+2001.12,1295.9,106.68,120,1.0,Not Graduate,No,Rural,0,Yes,1
+6024.7,2137.24,260.86,360,1.0,Not Graduate,No,Urban,0,Yes,0
+3336.08,158.83,158.63,240,1.0,Not Graduate,No,Rural,0,No,0
+8507.8,1311.51,296.31,180,0.0,Graduate,No,Semiurban,2,Yes,0
+6782.02,1023.6,,180,1.0,Not Graduate,No,Rural,3+,Yes,1
+3040.66,1466.37,213.49,360,1.0,Not Graduate,No,Urban,3+,Yes,0
+8336.63,983.7,107.85,240,1.0,Not Graduate,No,Semiurban,1,No,1
+10040.81,880.58,269.63,180,1.0,Graduate,No,Semiurban,0,No,1
+4976.49,1165.49,183.67,360,1.0,Graduate,No,Rural,0,Yes,1
+5259.0,3838.76,,300,1.0,Graduate,No,Semiurban,1,No,1
+7975.79,894.66,244.54,120,1.0,Graduate,No,Urban,2,No,1
+9707.41,2820.89,179.65,240,1.0,Graduate,No,Rural,0,Yes,1
+2301.35,1420.66,129.28,180,1.0,Graduate,No,Semiurban,3+,Yes,1
+3221.26,1371.68,170.53,120,,Graduate,No,Urban,0,No,0
+4601.13,1476.76,81.12,360,1.0,Graduate,,Rural,0,Yes,1
+4838.84,1826.45,228.75,180,1.0,Graduate,Yes,Urban,3+,Yes,0
+7874.01,952.29,316.11,120,1.0,Graduate,Yes,Semiurban,3+,Yes,1
+9729.76,2691.26,50.93,300,1.0,Not Graduate,No,Rural,,Yes,1
+10053.13,1829.67,95.91,240,1.0,Not Graduate,No,Rural,0,Yes,1
+2271.46,402.13,91.59,360,,Graduate,No,Semiurban,0,Yes,0
+3759.95,108.55,,180,1.0,Not Graduate,No,Urban,0,Yes,0
+2970.96,3761.39,145.75,300,1.0,Not Graduate,No,Semiurban,1,No,1
+4200.28,1511.56,103.86,240,1.0,Graduate,No,Rural,0,Yes,1
+3752.53,354.74,,240,1.0,Graduate,No,Rural,1,Yes,0
+6772.79,893.63,98.78,300,1.0,Graduate,No,Semiurban,0,No,1
+7138.86,2405.37,177.73,180,1.0,Graduate,No,Urban,0,No,1
+5616.66,1112.26,144.53,240,1.0,Not Graduate,Yes,Semiurban,1,Yes,0
+5374.05,1192.22,109.56,360,,Graduate,No,Urban,3+,Yes,1
+4694.54,2106.21,99.75,120,,Graduate,No,Urban,0,Yes,1
+4955.56,1618.84,246.66,360,1.0,Not Graduate,No,Rural,2,No,0
+10850.49,1925.31,225.86,240,1.0,Graduate,No,Urban,0,Yes,1
+7607.98,2090.74,178.76,120,1.0,Not Graduate,No,Rural,1,Yes,1
+4778.45,701.78,214.04,300,0.0,Graduate,No,Urban,3+,No,0
+5326.42,760.15,61.3,120,0.0,Graduate,Yes,Urban,0,Yes,1
+6842.64,630.04,72.35,120,0.0,Graduate,Yes,Rural,0,No,1
+3040.16,796.15,67.88,120,0.0,Graduate,No,Urban,0,No,0
+5978.78,1156.64,131.34,240,1.0,Graduate,No,Semiurban,0,Yes,1
+7422.21,1222.92,217.55,180,0.0,Graduate,No,Urban,1,Yes,1
+7001.26,3205.72,104.66,240,1.0,Graduate,No,Rural,,Yes,1
+3796.01,1562.76,232.42,180,1.0,Graduate,No,Rural,,No,0
+4139.84,1174.42,95.8,300,1.0,Graduate,No,Semiurban,1,No,1
+1876.59,513.24,122.06,300,1.0,Not Graduate,No,Urban,1,No,0
+7771.16,1000.39,104.02,300,0.0,Graduate,No,Semiurban,0,Yes,0
+12880.93,3949.44,117.2,300,1.0,Graduate,Yes,Urban,1,No,1
+3538.8,3908.54,123.95,300,1.0,Graduate,No,Semiurban,1,Yes,1
+8966.31,990.57,44.48,360,1.0,Graduate,No,Rural,0,Yes,1
+12365.19,244.99,156.42,240,1.0,Graduate,No,Rural,1,Yes,1
+4478.31,887.05,122.45,180,1.0,Graduate,No,Semiurban,2,No,1
+5329.82,3229.03,269.33,300,0.0,Not Graduate,Yes,Urban,0,No,0
+6283.86,1162.87,174.37,360,1.0,Graduate,,Urban,2,Yes,1
+6902.0,2107.71,152.99,360,1.0,Graduate,Yes,Rural,2,No,1
+6437.12,1268.75,261.4,360,,Graduate,No,Urban,2,Yes,0
+4644.85,326.1,248.35,240,1.0,Not Graduate,Yes,Semiurban,1,Yes,0
+7370.78,1303.39,275.3,300,1.0,Graduate,No,Semiurban,1,Yes,1
+4695.47,2304.77,99.0,360,1.0,Graduate,No,Urban,2,No,1
+6635.54,786.76,66.92,360,1.0,Graduate,No,Rural,1,Yes,1
+5524.48,2263.17,44.63,300,1.0,Graduate,Yes,Rural,0,Yes,1
+2146.56,1366.12,212.59,240,1.0,Graduate,No,Rural,0,No,0
+9549.6,2180.57,40.21,360,1.0,Not Graduate,Yes,Rural,,No,1
+4193.45,1635.77,145.63,180,1.0,Graduate,No,Rural,0,No,1
+9972.0,545.27,,120,1.0,Graduate,Yes,Semiurban,0,Yes,1
+8807.95,1008.62,228.02,120,0.0,Not Graduate,No,Urban,0,No,1
+6198.86,982.72,167.46,120,1.0,Graduate,No,Semiurban,3+,Yes,1
+7062.44,755.48,227.37,240,1.0,Graduate,No,Rural,3+,Yes,1
+7444.64,1543.19,147.22,360,1.0,Graduate,No,Rural,2,Yes,1
+5103.86,4416.35,76.96,120,1.0,Graduate,No,Urban,3+,No,1
+5216.94,2693.62,102.57,120,1.0,Graduate,No,Urban,3+,Yes,1
+7283.9,2939.14,202.11,300,1.0,Graduate,No,Urban,,Yes,1
+5551.64,716.68,50.69,360,1.0,Not Graduate,Yes,Semiurban,0,Yes,1
+4652.02,2971.86,,360,1.0,Not Graduate,No,Urban,0,Yes,1
+3825.91,3640.74,90.73,300,1.0,Not Graduate,No,Semiurban,0,Yes,1
+6722.86,696.46,124.83,360,1.0,Graduate,No,Rural,0,Yes,1
+4127.41,1768.87,177.3,180,1.0,Graduate,No,Semiurban,2,No,0
+8146.26,1802.48,224.48,240,0.0,Graduate,No,Urban,0,Yes,0
+8451.98,1067.51,58.94,300,1.0,Graduate,No,Semiurban,0,No,1
+7038.15,1453.91,79.95,120,,Not Graduate,No,Semiurban,0,No,0
+7697.81,1865.78,63.01,360,1.0,Graduate,No,Semiurban,0,No,1
+7047.49,1124.42,127.43,180,1.0,Not Graduate,No,Urban,1,Yes,1
+7941.71,2607.51,67.53,180,1.0,Graduate,Yes,Semiurban,1,No,1
+7791.76,404.33,155.79,240,1.0,Graduate,Yes,Urban,0,Yes,1
+6561.36,979.31,72.71,180,1.0,Graduate,No,Semiurban,1,Yes,1
+8857.45,2137.07,239.68,360,1.0,Graduate,No,Semiurban,1,No,1
+5187.83,4116.45,45.61,360,1.0,Not Graduate,,Semiurban,2,No,1
+3882.44,2719.37,81.51,180,1.0,Not Graduate,No,Urban,0,Yes,1
+3786.75,1431.88,276.75,360,1.0,Graduate,Yes,Urban,0,Yes,0
+4839.01,1166.88,143.58,360,1.0,Graduate,No,Urban,0,No,1
+1985.8,1024.18,99.04,120,0.0,Graduate,No,Rural,,No,0
+6171.32,1029.06,417.64,300,1.0,Graduate,No,Urban,0,Yes,0
+7488.7,210.61,112.2,360,1.0,Graduate,No,Semiurban,0,Yes,1
+8399.03,4006.63,173.8,360,1.0,Not Graduate,Yes,Rural,0,Yes,1
+2380.96,1235.12,83.51,240,1.0,Graduate,No,Urban,2,No,1
+3846.36,658.95,75.4,300,1.0,Graduate,No,Urban,1,Yes,1
+8037.2,1749.19,178.97,300,1.0,Not Graduate,No,Rural,0,No,1
+5112.42,705.46,289.24,300,1.0,Graduate,No,Rural,,No,0
+7413.97,2440.81,101.39,180,1.0,Graduate,No,Urban,0,No,1
+2962.62,677.39,72.26,120,1.0,Graduate,No,Rural,0,No,1
+9919.61,2204.97,210.78,120,1.0,Graduate,No,Semiurban,0,Yes,1
+2846.23,1012.31,101.93,240,0.0,Graduate,No,Semiurban,0,Yes,0
+853.11,1587.13,156.87,300,1.0,Graduate,No,Semiurban,2,Yes,0
+6090.24,2321.61,99.75,300,1.0,Not Graduate,No,Urban,1,Yes,1
+6161.27,834.91,108.84,360,1.0,Not Graduate,No,Semiurban,1,Yes,1
+4419.77,2283.11,79.71,180,0.0,Not Graduate,No,Rural,0,Yes,0
+6927.85,221.8,181.37,180,1.0,Graduate,,Semiurban,0,No,0
+7015.19,3457.23,159.24,240,1.0,Not Graduate,No,Rural,0,No,1
+6680.1,2556.68,156.43,120,0.0,Graduate,No,Semiurban,1,Yes,0
+4381.52,1202.63,88.34,300,1.0,Graduate,No,Rural,0,Yes,1
+3985.25,2870.98,152.23,240,1.0,Graduate,No,Semiurban,0,Yes,1
+4604.61,2672.58,308.77,180,1.0,Graduate,,Semiurban,1,No,0
+3727.15,1288.04,72.54,180,1.0,Graduate,No,Semiurban,3+,Yes,1
+9037.71,1277.55,83.85,180,0.0,Graduate,Yes,Rural,0,No,1
+4792.28,589.55,86.39,300,1.0,Not Graduate,No,Rural,0,No,1
+6012.01,1340.95,137.24,300,1.0,Graduate,No,Semiurban,0,No,1
+8022.77,315.07,69.46,300,1.0,Not Graduate,Yes,Rural,1,No,1
+3639.49,2186.09,167.58,360,1.0,Graduate,,Rural,0,No,1
+2785.5,2218.8,42.56,120,1.0,Graduate,No,Urban,1,No,1
+3733.4,225.79,192.4,180,1.0,Graduate,No,Semiurban,1,Yes,0
+6308.58,3239.9,154.98,180,0.0,Graduate,No,Rural,0,Yes,0
+6116.98,774.75,305.23,360,1.0,Graduate,,Rural,0,No,0
+6674.41,6894.52,74.47,180,1.0,Graduate,No,Rural,0,Yes,1
+5336.66,1527.58,215.0,180,1.0,Graduate,No,Rural,,Yes,1
+1358.56,3260.97,122.64,300,1.0,Graduate,No,Urban,0,No,0
+5259.07,572.47,110.18,300,1.0,Not Graduate,No,Rural,0,No,1
+8493.9,1010.54,72.43,120,1.0,Graduate,No,Rural,1,Yes,1
+9454.49,831.4,100.54,180,1.0,Graduate,Yes,Urban,0,Yes,1
+5832.99,309.0,102.99,240,1.0,Not Graduate,,Semiurban,1,Yes,0
+6127.23,405.65,53.79,180,1.0,Graduate,Yes,Semiurban,0,Yes,1
+7352.73,1167.0,154.15,180,0.0,Not Graduate,No,Urban,,No,0
+9336.46,1706.03,144.03,120,1.0,Not Graduate,,Semiurban,2,No,1
+5601.37,517.89,173.44,240,1.0,Not Graduate,Yes,Semiurban,,No,1
+7307.56,961.5,93.55,180,,Graduate,No,Urban,,Yes,1
+4290.65,702.3,196.07,240,1.0,Graduate,Yes,Rural,1,Yes,1
+2994.18,1227.83,246.0,300,1.0,Graduate,No,Urban,2,No,0
+4505.3,2071.64,114.63,300,1.0,Graduate,No,Urban,0,Yes,1
+10272.13,1394.53,75.33,240,0.0,Graduate,No,Urban,1,Yes,1
+7372.76,801.86,133.6,180,1.0,Graduate,Yes,Urban,2,No,1
+3136.2,2613.02,130.43,240,1.0,Not Graduate,No,Urban,0,No,1
+7524.1,1666.35,117.79,240,1.0,Graduate,No,Rural,0,Yes,1
+3255.64,1425.24,173.65,300,1.0,Not Graduate,No,Semiurban,1,Yes,0
+6633.54,523.97,107.35,240,1.0,Not Graduate,No,Urban,0,Yes,1
+3571.99,2428.33,71.97,360,1.0,Graduate,Yes,Rural,0,No,1
+3047.95,1788.13,139.94,360,0.0,Graduate,No,Urban,0,No,0
+11028.84,1854.82,177.87,300,0.0,Graduate,,Rural,0,Yes,0
+4790.59,1080.85,185.24,180,1.0,Not Graduate,No,Semiurban,0,Yes,1
+7313.69,933.56,103.64,180,1.0,Graduate,No,Rural,0,No,1
+5706.75,4020.08,150.18,300,1.0,Graduate,No,Rural,0,Yes,1
+3383.08,922.13,249.38,180,0.0,Graduate,Yes,Semiurban,1,No,0
+5028.06,431.08,248.32,120,1.0,Not Graduate,Yes,Semiurban,0,No,0
+3397.62,1478.63,218.11,360,1.0,Not Graduate,Yes,Rural,0,No,0
+14471.42,1279.84,51.74,120,1.0,Graduate,Yes,Urban,0,No,1
+7890.11,2693.27,107.88,120,1.0,Graduate,No,Urban,0,Yes,1
+5658.44,1146.15,240.27,120,1.0,Graduate,No,Semiurban,0,Yes,0
+7141.4,2025.65,51.56,300,0.0,Graduate,No,Urban,0,No,1
+7666.72,3387.97,125.02,120,0.0,Not Graduate,No,Semiurban,1,Yes,1
+7675.69,1714.21,92.72,240,1.0,Not Graduate,No,Rural,0,Yes,1
+7531.62,548.48,151.82,180,1.0,Not Graduate,No,Rural,0,Yes,1
+7278.52,1749.11,33.73,300,0.0,Graduate,No,Urban,1,Yes,1
+5868.21,974.87,228.87,240,1.0,Graduate,,Semiurban,0,Yes,1
+10651.77,1553.35,128.18,240,1.0,Graduate,,Urban,,No,1
+6038.06,1287.14,69.26,360,1.0,Graduate,No,Urban,2,Yes,1
+5732.95,422.24,85.71,360,0.0,Graduate,Yes,Rural,0,Yes,1
+6061.48,1141.18,154.5,240,1.0,Not Graduate,No,Urban,3+,Yes,1
+6256.5,520.58,82.05,360,1.0,Graduate,No,Rural,3+,Yes,1
+2390.73,866.19,284.58,180,0.0,Not Graduate,No,Semiurban,0,No,0
+3715.15,2422.89,120.48,180,1.0,Graduate,No,Urban,2,Yes,1
+5336.58,1363.96,258.92,360,0.0,Graduate,No,Rural,2,Yes,0
+2329.12,1941.27,140.07,120,1.0,Graduate,No,Urban,3+,Yes,0
+5654.32,1447.15,181.35,240,1.0,Graduate,No,Semiurban,1,No,1
+6219.59,1030.4,175.93,180,1.0,Graduate,No,Urban,1,Yes,1
+2927.31,1556.55,99.05,360,1.0,Not Graduate,No,Urban,0,Yes,1
+4149.35,261.29,182.48,360,1.0,Graduate,No,Rural,0,Yes,0
+9622.76,2191.36,103.73,180,0.0,Not Graduate,No,Semiurban,0,Yes,1
+7173.68,642.82,48.64,180,1.0,Not Graduate,No,Semiurban,0,Yes,1
+6993.37,1856.84,,120,0.0,Graduate,No,Semiurban,3+,No,1
+9106.07,998.44,63.63,360,1.0,Not Graduate,No,Urban,0,Yes,1
+3750.04,422.51,101.81,360,1.0,Graduate,No,Rural,1,No,1
+2931.67,743.97,126.01,300,1.0,Not Graduate,No,Urban,0,Yes,0
+8569.2,1863.62,76.62,120,1.0,Graduate,No,Urban,0,Yes,1
+5405.41,4886.39,169.54,180,1.0,Graduate,No,Urban,0,No,1
+3702.06,1225.88,103.08,180,0.0,Graduate,No,Semiurban,0,Yes,1
+12950.87,4513.38,62.52,240,1.0,Graduate,No,Rural,3+,No,1
+2380.81,260.53,77.32,180,1.0,Not Graduate,No,Semiurban,,No,0
+6092.68,1060.26,135.69,360,1.0,Not Graduate,Yes,Urban,0,No,1
+5121.67,1226.64,112.3,180,1.0,Not Graduate,No,Urban,0,Yes,1
+4723.56,1932.63,148.93,360,1.0,Graduate,No,Rural,0,Yes,0
+1600.5,768.83,136.19,360,1.0,Graduate,No,Semiurban,0,Yes,0
+10589.87,1662.08,,120,1.0,Graduate,No,Urban,0,Yes,1
+2660.34,1102.11,91.51,180,1.0,Graduate,No,Urban,0,Yes,1
+4936.81,2956.1,195.27,120,1.0,Graduate,No,Rural,0,Yes,1
+4559.34,1479.61,80.35,360,1.0,Graduate,No,Urban,0,Yes,1
+7268.46,6526.64,261.96,180,1.0,Graduate,,Semiurban,2,Yes,1
+2394.81,1109.01,54.76,180,0.0,Graduate,No,Semiurban,0,No,1
+6885.56,2828.11,192.11,120,1.0,Graduate,No,Urban,0,No,1
+6106.31,3445.83,,120,,Graduate,No,Urban,1,Yes,1
+4053.27,68.2,73.58,360,1.0,Not Graduate,Yes,Urban,1,No,1
+6778.17,2172.11,133.74,360,0.0,Graduate,Yes,Rural,2,Yes,0
+5649.78,1077.73,81.83,180,1.0,Not Graduate,No,Rural,2,Yes,1
+11700.53,481.57,94.74,180,1.0,Graduate,No,Semiurban,0,Yes,1
+5119.56,2990.88,104.42,300,,Not Graduate,No,Semiurban,0,No,1
+3468.54,806.99,184.6,300,1.0,Graduate,No,Urban,0,Yes,0
+6916.05,243.89,90.8,240,1.0,Graduate,No,Urban,2,Yes,1
+4827.03,1506.16,144.37,360,1.0,Graduate,No,Urban,0,No,1
+5598.16,3292.92,188.15,240,1.0,Not Graduate,No,Rural,1,Yes,1
+2943.76,487.69,131.88,240,1.0,Graduate,Yes,Rural,1,No,0
+7317.8,2373.03,155.62,120,1.0,Graduate,No,Urban,0,Yes,1
+4467.75,175.02,125.63,120,,Not Graduate,No,Urban,0,No,0
+6317.9,3450.63,167.78,300,1.0,Graduate,No,Semiurban,0,No,1
+12997.09,1738.73,61.48,240,0.0,Graduate,,Rural,0,No,1
+4983.73,440.01,250.39,300,1.0,Graduate,No,Urban,0,No,1
+7759.17,2225.2,87.69,360,0.0,Graduate,No,Rural,0,No,1
+5143.23,845.81,,180,,Graduate,No,Urban,1,Yes,0
+4079.67,590.13,39.73,120,0.0,Graduate,No,Urban,2,No,0
+9771.01,830.49,97.23,360,1.0,Not Graduate,No,Semiurban,1,No,1
+2021.17,2071.0,147.42,360,,Not Graduate,Yes,Semiurban,1,Yes,0
+8638.85,556.51,267.2,120,1.0,Graduate,No,Semiurban,0,No,0
+1888.11,102.99,171.57,120,1.0,Graduate,No,Urban,0,Yes,0
+8247.2,866.65,101.32,240,1.0,Not Graduate,,Semiurban,0,Yes,1
+5637.08,3073.92,52.06,300,1.0,Not Graduate,No,Urban,0,Yes,1
+3473.25,3046.29,236.18,360,1.0,Not Graduate,No,Rural,2,Yes,0
+4609.73,829.51,98.76,240,1.0,Graduate,No,Rural,3+,Yes,1
+7574.21,804.83,147.21,240,1.0,Not Graduate,No,Urban,0,Yes,1
+12444.89,763.29,101.47,360,1.0,Not Graduate,No,Semiurban,0,Yes,1
+2445.02,734.75,156.47,360,1.0,Graduate,Yes,Semiurban,0,Yes,0
+3578.27,778.77,230.95,180,1.0,Graduate,No,Rural,0,No,0
+2810.89,1560.27,183.5,300,0.0,Graduate,No,Urban,1,Yes,0
+5123.91,3124.04,111.21,360,1.0,Graduate,No,Urban,1,Yes,1
+8345.07,555.66,238.96,120,1.0,Not Graduate,No,Urban,2,Yes,1
+2617.61,654.76,296.31,180,0.0,Not Graduate,Yes,Rural,1,Yes,0
+5568.72,1693.45,206.84,300,1.0,Not Graduate,,Rural,0,Yes,0
+8228.05,2155.18,103.13,120,1.0,Not Graduate,No,Semiurban,3+,Yes,1
+4578.54,314.98,192.31,120,0.0,Graduate,Yes,Urban,,No,0
+1198.51,3913.5,205.79,300,1.0,Graduate,Yes,Urban,0,No,1
+6131.73,1002.87,112.32,180,1.0,Not Graduate,No,Urban,0,Yes,1
+9453.2,347.5,296.29,120,0.0,Graduate,No,Urban,2,Yes,0
+3257.1,298.88,225.8,240,0.0,Graduate,Yes,Rural,0,No,0
+2138.97,279.91,115.35,300,1.0,Graduate,No,Semiurban,0,Yes,0
+6470.18,2791.26,103.08,300,1.0,Graduate,Yes,Rural,0,Yes,1
+6550.5,1372.48,203.45,360,1.0,Graduate,No,Semiurban,2,No,1
+4429.54,2808.69,335.85,180,1.0,Graduate,No,Urban,0,No,0
+4024.65,1182.46,64.0,240,1.0,Graduate,No,Urban,1,Yes,1
+5689.0,2755.3,160.28,240,1.0,Not Graduate,No,Urban,2,Yes,1
+3227.94,1159.57,190.57,360,0.0,Not Graduate,No,Urban,3+,Yes,0
+3230.49,1926.83,229.91,120,0.0,Not Graduate,No,Urban,2,Yes,0
+7552.21,1245.78,191.52,120,1.0,Graduate,,Rural,0,No,1
+3118.68,1105.12,99.47,240,1.0,Not Graduate,Yes,Semiurban,0,Yes,0
+2211.81,607.04,59.86,180,1.0,Not Graduate,No,Rural,0,No,1
+4020.79,2117.84,109.16,120,1.0,Graduate,No,Urban,0,Yes,1
+4480.33,489.88,188.3,300,1.0,Not Graduate,No,Semiurban,3+,Yes,0
+6885.23,2115.35,93.86,360,1.0,Graduate,No,Semiurban,,Yes,1
+4189.5,1419.82,247.78,180,1.0,Not Graduate,No,Urban,0,Yes,0
+10155.66,2155.31,120.09,120,0.0,Graduate,No,Semiurban,0,Yes,1
+5824.09,1512.97,90.7,240,1.0,Graduate,No,Rural,0,No,1
+3755.19,2962.79,169.31,360,1.0,Graduate,No,Rural,0,No,1
+6756.14,1794.71,113.74,120,1.0,Graduate,No,Rural,,No,1
+10075.8,1442.48,101.59,240,1.0,Graduate,No,Rural,1,No,1
+7461.06,86.95,315.49,120,0.0,Not Graduate,No,Semiurban,1,No,0
+2537.41,3044.51,93.55,360,1.0,Not Graduate,No,Rural,,Yes,1
+4662.44,276.48,107.12,300,1.0,Not Graduate,No,Semiurban,0,Yes,1
+6273.96,381.5,170.55,300,1.0,Graduate,Yes,Urban,0,No,0
+7324.65,2299.25,245.92,240,1.0,Not Graduate,No,Rural,2,Yes,1
+5138.4,1334.48,162.48,300,0.0,Graduate,No,Urban,0,Yes,0
+4809.19,289.77,135.39,360,1.0,Not Graduate,No,Rural,0,No,1
+11661.86,803.87,333.89,240,1.0,Graduate,No,Urban,0,No,1
+7509.73,2936.36,104.47,120,1.0,Graduate,No,Urban,2,Yes,1
+6765.51,1479.44,104.75,180,1.0,Not Graduate,No,Urban,1,Yes,1
+4273.82,1359.72,94.28,120,1.0,Not Graduate,Yes,Urban,2,Yes,1
+3204.81,721.74,157.44,360,1.0,Graduate,No,Urban,0,Yes,0
+6818.33,2356.44,79.6,240,1.0,Not Graduate,Yes,Semiurban,,Yes,1
+7871.65,1210.16,68.62,120,0.0,Graduate,No,Semiurban,1,No,1
+5585.51,2057.52,106.95,240,1.0,Not Graduate,No,Rural,0,Yes,1
+7518.62,657.89,50.59,300,1.0,Graduate,No,Semiurban,3+,Yes,1
+7603.47,4903.78,147.24,180,0.0,Graduate,No,Urban,,No,1
+8102.11,3304.15,157.64,360,1.0,Graduate,No,Semiurban,3+,Yes,1
+2514.85,1467.64,171.34,120,1.0,Graduate,No,Semiurban,2,No,0
+4724.53,1713.72,196.5,180,1.0,Not Graduate,,Urban,0,Yes,1
+7000.72,810.44,108.55,360,1.0,Graduate,No,Semiurban,0,No,1
+5730.02,2174.53,231.89,360,1.0,Graduate,No,Urban,0,Yes,1
+7613.94,116.63,220.56,300,1.0,Graduate,No,Semiurban,1,Yes,1
+6763.71,3873.5,73.55,240,1.0,Graduate,,Urban,1,Yes,1
+1667.23,2085.94,125.83,240,1.0,Not Graduate,No,Rural,2,No,1
+8952.81,545.14,30.21,180,1.0,Graduate,,Semiurban,0,Yes,1
+4448.17,3810.65,233.52,300,1.0,Graduate,No,Rural,1,Yes,1
+3647.97,4628.74,194.78,360,1.0,Graduate,No,Urban,0,No,1
+8821.55,1781.69,260.03,300,1.0,Graduate,No,Urban,0,Yes,1
+7356.57,667.89,54.5,300,1.0,Not Graduate,No,Rural,2,No,1
+9365.86,1376.05,164.77,180,1.0,Graduate,No,Urban,0,No,1
+6304.91,1969.43,97.7,240,1.0,Graduate,No,Urban,0,No,1
+4696.23,1675.46,39.28,300,1.0,Not Graduate,No,Urban,0,No,1
+5979.99,545.22,209.12,300,0.0,Graduate,No,Urban,0,Yes,0
+3332.97,1944.12,64.73,300,1.0,Not Graduate,No,Urban,0,No,1
+2774.44,2913.22,154.19,120,1.0,Graduate,No,Urban,1,Yes,1
+4122.03,429.81,97.1,300,1.0,Not Graduate,No,Urban,1,Yes,0
+10591.03,481.96,140.93,300,1.0,Graduate,No,Urban,0,Yes,1
+4322.71,782.1,,360,1.0,Graduate,No,Rural,0,Yes,1
+2237.65,1124.16,141.13,120,0.0,Graduate,No,Semiurban,,Yes,0
+5205.51,2398.3,78.74,300,0.0,Not Graduate,No,Urban,1,No,1
+4295.53,2891.4,319.37,300,1.0,Not Graduate,No,Rural,0,No,0
+9024.76,642.19,109.37,180,1.0,Graduate,No,Urban,0,No,1
+10256.73,1550.3,87.31,180,1.0,Not Graduate,No,Semiurban,0,Yes,1
+4595.1,2812.72,123.82,120,1.0,Graduate,No,Urban,0,Yes,1
+6302.19,5086.29,55.26,360,1.0,Not Graduate,No,Rural,1,No,1
+6539.31,1544.28,91.58,120,,Not Graduate,No,Rural,0,Yes,1
+5474.82,1607.91,112.87,120,0.0,Graduate,Yes,Semiurban,0,No,0
+5023.72,1789.62,146.89,180,0.0,Not Graduate,No,Urban,0,No,0
+3529.55,1031.34,132.65,180,1.0,Graduate,Yes,Rural,3+,Yes,0
+2048.04,1457.4,165.0,360,1.0,Graduate,No,Semiurban,1,Yes,0
+3519.51,159.27,126.41,300,1.0,Graduate,No,Semiurban,0,Yes,0
+5386.48,814.24,219.31,360,1.0,Not Graduate,No,Urban,0,Yes,0
+2620.0,1922.56,179.26,300,1.0,Not Graduate,No,Rural,2,Yes,0
+6154.67,608.73,158.61,240,1.0,Not Graduate,No,Urban,0,No,1
+5781.69,2437.29,237.16,180,1.0,Not Graduate,No,Urban,3+,Yes,1
+4299.03,237.13,237.15,240,1.0,Not Graduate,No,Urban,0,Yes,0
+4924.9,2372.54,137.61,240,1.0,Graduate,Yes,Rural,0,Yes,1
+2861.51,2368.1,106.57,180,0.0,Graduate,No,Semiurban,1,Yes,0
+8038.05,5145.65,144.16,240,1.0,Graduate,No,Urban,1,No,1
+7977.72,998.34,120.87,120,1.0,Graduate,No,Urban,3+,Yes,1
+3119.62,1335.38,104.36,300,1.0,Graduate,No,Rural,,No,1
+3164.97,3625.73,141.29,360,1.0,Graduate,No,Urban,0,No,1
+3542.39,3321.39,156.17,180,1.0,Not Graduate,No,Semiurban,1,No,1
+7154.69,2688.64,174.99,120,1.0,Not Graduate,No,Urban,2,Yes,1
+6530.12,1717.7,255.76,360,1.0,Graduate,,Semiurban,0,Yes,1
+8777.34,3560.53,148.32,360,1.0,Not Graduate,No,Urban,0,No,1
+9212.02,6346.64,,360,0.0,Graduate,No,Urban,0,No,1
+2494.79,2051.35,206.57,240,,Not Graduate,No,Urban,0,No,0
+7041.68,1384.93,83.05,240,1.0,Graduate,No,Semiurban,2,Yes,1
+9049.57,2227.31,50.91,240,1.0,Graduate,Yes,Urban,0,Yes,1
+4777.85,1528.09,163.64,240,0.0,Not Graduate,No,Urban,0,No,0
+5539.17,1070.85,109.15,120,1.0,Graduate,No,Urban,2,Yes,1
+5160.07,2444.46,113.48,240,,Graduate,No,Semiurban,0,Yes,0
+5266.05,882.81,81.99,180,0.0,Graduate,No,Urban,1,Yes,1
+8025.9,2021.7,,360,1.0,Graduate,No,Rural,2,No,1
+11470.04,303.37,52.16,120,0.0,Not Graduate,No,Semiurban,0,Yes,1
+9998.74,3988.21,171.84,240,1.0,Graduate,No,Rural,0,Yes,1
+4394.72,685.17,128.77,360,1.0,Not Graduate,No,Urban,0,Yes,1
+6311.18,374.51,263.62,120,0.0,Graduate,No,Semiurban,1,Yes,0
+3804.06,3245.08,207.02,360,1.0,Graduate,No,Semiurban,0,No,1
+3993.88,3657.55,70.18,120,1.0,Graduate,No,Urban,0,Yes,1
+5427.65,1692.15,179.34,300,1.0,Not Graduate,No,Rural,,Yes,1
+3941.92,1237.5,161.28,120,0.0,Graduate,,Semiurban,1,Yes,0
+4226.9,1018.1,123.95,240,1.0,Graduate,No,Semiurban,0,Yes,1
+6243.82,1625.3,172.47,360,1.0,Graduate,,Semiurban,2,Yes,1
+6997.77,1292.11,91.47,360,1.0,Graduate,No,Semiurban,1,No,1
+6914.85,1172.25,135.37,360,1.0,Not Graduate,No,Semiurban,1,No,1
+6945.47,620.79,129.95,180,1.0,Graduate,No,Urban,3+,Yes,1
+2965.33,466.79,84.31,180,1.0,Graduate,No,Semiurban,0,Yes,1
+3845.23,1425.73,109.29,240,0.0,Graduate,No,Rural,0,Yes,1
+5698.92,1588.79,99.76,300,1.0,Graduate,No,Semiurban,1,No,1
+8867.4,720.72,156.11,180,1.0,Graduate,No,Urban,0,Yes,1
+14234.78,813.69,233.61,120,,Graduate,No,Urban,1,Yes,1
+6425.09,1585.97,61.66,240,0.0,Graduate,Yes,Rural,3+,No,1
+7686.49,605.92,158.48,300,1.0,Graduate,No,Semiurban,2,Yes,1
+2797.34,2759.84,97.84,120,1.0,Graduate,No,Rural,1,Yes,1
+7595.15,1964.66,200.67,360,0.0,Not Graduate,No,Rural,2,Yes,0
+12515.99,714.79,157.52,180,,Not Graduate,No,Rural,0,Yes,0
+3838.43,1893.82,53.23,120,1.0,Graduate,No,Rural,0,No,1
+4292.78,619.67,141.35,300,1.0,Graduate,No,Semiurban,0,No,1
+8136.93,2375.75,120.59,240,1.0,Not Graduate,No,Urban,0,Yes,1
+5666.07,642.26,65.36,120,1.0,Not Graduate,Yes,Urban,0,Yes,1
+1952.15,1218.57,98.52,240,0.0,Graduate,Yes,Semiurban,2,Yes,0
+4416.48,1491.83,138.19,360,0.0,Not Graduate,Yes,Rural,2,Yes,0
+10237.85,3620.62,100.04,300,1.0,Not Graduate,No,Semiurban,1,Yes,1
+4907.53,680.36,212.04,300,1.0,Graduate,Yes,Rural,0,Yes,0
+4905.63,655.56,120.03,180,1.0,Graduate,No,Rural,0,Yes,1
+7908.91,324.44,94.83,300,1.0,Not Graduate,No,Semiurban,3+,Yes,1
+6528.58,4344.08,,120,1.0,Graduate,No,Semiurban,1,Yes,1
+4784.31,1369.61,151.39,120,0.0,Not Graduate,No,Rural,1,Yes,0
+4158.11,2805.47,201.57,120,1.0,Not Graduate,No,Rural,3+,Yes,1
+17251.48,826.14,,360,1.0,Not Graduate,No,Rural,,Yes,1
+9485.94,893.12,148.31,300,1.0,Graduate,No,Rural,1,Yes,1
+6944.32,1286.46,109.13,300,1.0,Graduate,Yes,Semiurban,0,Yes,1
+7141.84,1316.29,266.83,120,1.0,Graduate,No,Urban,0,No,1
+5281.04,2170.91,157.05,180,1.0,Not Graduate,No,Urban,1,Yes,1
+6493.69,1400.16,,180,1.0,Not Graduate,No,Rural,0,Yes,1
+5025.16,985.04,100.04,300,1.0,Graduate,Yes,Urban,1,Yes,1
+3670.16,4397.84,214.37,300,1.0,Graduate,No,Urban,0,No,1
+6607.66,613.05,50.05,240,1.0,Not Graduate,No,Urban,0,No,1
+4825.92,683.7,142.49,300,0.0,Not Graduate,No,Urban,,Yes,0
+6761.13,621.08,92.13,120,0.0,Graduate,No,Urban,0,No,1
+7325.04,2230.43,191.74,360,1.0,Graduate,Yes,Urban,2,No,1
+6919.71,1852.23,152.14,300,1.0,Not Graduate,No,Rural,0,Yes,1
+3525.46,1176.21,140.8,300,0.0,Not Graduate,No,Rural,1,No,0
+4586.24,592.19,74.33,120,1.0,Not Graduate,No,Rural,0,Yes,1
+4869.34,1487.02,124.91,240,1.0,Graduate,No,Semiurban,0,Yes,1
+8529.61,2451.18,155.17,300,1.0,Graduate,No,Urban,0,No,1
+8334.27,3720.23,201.64,180,1.0,Graduate,No,Urban,3+,No,1
+3954.61,796.06,165.1,180,1.0,Not Graduate,,Semiurban,0,Yes,1
+2930.11,1172.96,191.73,180,1.0,Not Graduate,No,Urban,2,Yes,0
+14540.37,1839.31,58.97,360,0.0,Not Graduate,No,Rural,0,No,1
+6799.01,976.87,139.17,360,1.0,Graduate,No,Rural,0,No,1
+2734.15,381.68,205.53,300,1.0,Not Graduate,,Semiurban,2,Yes,0
+4259.82,1177.65,33.53,300,0.0,Graduate,Yes,Rural,0,Yes,0
+8686.94,433.34,115.08,300,1.0,Graduate,No,Semiurban,0,Yes,1
+12945.9,2597.57,155.92,360,0.0,Graduate,No,Rural,0,Yes,1
+11985.04,1042.1,219.05,300,0.0,Not Graduate,No,Urban,0,No,0
+6671.93,1271.22,136.15,120,1.0,Not Graduate,No,Rural,0,Yes,1
+5608.75,699.86,128.45,240,0.0,Graduate,No,Semiurban,2,No,1
+3361.43,1309.67,149.15,180,1.0,Graduate,No,Urban,0,No,1
+5825.08,3137.75,156.66,180,1.0,Not Graduate,No,Semiurban,3+,Yes,1
+3584.89,2793.77,81.51,120,1.0,Graduate,No,Urban,0,Yes,1
+4607.3,501.99,99.95,300,1.0,Not Graduate,,Urban,0,Yes,1
+8133.15,35.86,45.19,360,0.0,Graduate,Yes,Rural,0,Yes,1
+5013.55,1184.86,92.13,300,1.0,Graduate,No,Rural,0,Yes,1
+4858.52,1047.91,71.45,300,,Graduate,Yes,Urban,,Yes,1
+5470.86,996.51,81.11,180,1.0,Graduate,No,Rural,0,Yes,1
+15511.64,840.43,335.05,180,1.0,Graduate,No,Rural,3+,Yes,1
+3183.75,490.89,212.78,360,1.0,Graduate,No,Semiurban,1,Yes,0
+6359.45,5377.48,72.36,180,1.0,Graduate,No,Rural,1,Yes,1
+11507.86,4341.49,62.61,300,0.0,Graduate,No,Urban,0,No,0
+5463.42,961.86,95.04,120,1.0,Not Graduate,No,Rural,3+,Yes,1
+9408.39,1471.26,61.41,360,1.0,Graduate,Yes,Urban,0,No,1
+2829.05,2629.43,147.18,120,1.0,Graduate,No,Urban,2,No,1
+5090.12,1467.62,,300,,Not Graduate,No,Semiurban,0,No,0
+3771.55,899.23,80.45,360,1.0,Graduate,No,Urban,0,No,1
+5436.93,388.85,179.99,120,1.0,Graduate,No,Urban,3+,Yes,0
+5489.72,1346.0,180.08,360,1.0,Not Graduate,No,Semiurban,0,Yes,1
+5751.76,439.96,89.95,300,1.0,Not Graduate,,Urban,2,Yes,1
+8099.88,2995.11,79.0,360,1.0,Not Graduate,No,Semiurban,0,Yes,1
+1561.42,1300.27,104.23,300,1.0,Graduate,No,Urban,0,Yes,0
+4169.89,1946.73,169.3,360,1.0,Not Graduate,No,Rural,2,Yes,0
+6165.76,1022.62,321.09,360,1.0,Graduate,No,Semiurban,1,Yes,1
+2008.04,2386.35,167.3,180,1.0,Graduate,No,Semiurban,1,Yes,0
+7364.99,781.58,69.01,300,0.0,Not Graduate,No,Urban,0,Yes,1
+4132.43,1657.27,151.11,240,1.0,Graduate,,Semiurban,0,Yes,1
+5135.15,991.98,136.3,360,1.0,Not Graduate,No,Urban,0,Yes,1
+8262.2,1117.14,132.3,120,1.0,Graduate,No,Semiurban,0,No,1
+9597.61,2605.98,62.38,180,1.0,Graduate,No,Semiurban,,No,1
+7464.42,695.07,150.91,180,1.0,Not Graduate,No,Rural,0,Yes,1
+3138.22,1741.32,126.94,360,0.0,Graduate,No,Urban,1,No,0
+7300.09,3237.41,67.41,240,0.0,Not Graduate,Yes,Rural,2,Yes,1
+7517.35,2541.24,,180,0.0,Not Graduate,No,Semiurban,0,Yes,0
+6871.02,801.08,63.57,300,0.0,Not Graduate,No,Urban,2,Yes,1
+10285.17,1916.36,160.74,360,1.0,Graduate,No,Rural,3+,No,1
+5820.13,237.36,119.16,360,1.0,Graduate,No,Semiurban,0,Yes,0
+10109.82,2666.56,,240,1.0,Not Graduate,No,Rural,0,Yes,1
+10082.59,6334.58,231.85,300,0.0,Not Graduate,No,Semiurban,0,No,1
+7610.99,1670.04,200.02,300,1.0,Graduate,No,Semiurban,2,Yes,1
+6404.53,3345.33,119.41,240,1.0,Not Graduate,No,Urban,0,No,1
+6888.57,370.69,82.92,120,1.0,Graduate,,Urban,1,Yes,1
+11263.81,542.3,,300,0.0,Not Graduate,No,Urban,0,Yes,1
+8862.35,1019.56,111.06,120,1.0,Graduate,No,Semiurban,2,No,1
+3327.19,1176.87,201.72,120,1.0,Graduate,Yes,Rural,2,Yes,0
+6696.18,1677.75,154.76,360,0.0,Graduate,No,Urban,3+,No,0
+3677.55,804.41,204.98,360,1.0,Graduate,No,Urban,0,No,0
+4073.98,1482.83,61.13,180,0.0,Not Graduate,No,Urban,0,No,0
+4693.4,2602.44,213.46,360,1.0,Graduate,No,Urban,0,Yes,1
+2689.47,1911.35,248.34,300,1.0,Not Graduate,No,Semiurban,0,Yes,0
+3561.05,993.02,85.98,300,0.0,Graduate,No,Rural,0,Yes,1
+10533.87,2255.6,189.4,120,1.0,Graduate,No,Semiurban,3+,Yes,1
+4061.94,958.69,238.28,300,,Graduate,,Semiurban,2,No,0
+8120.11,1422.55,95.5,360,1.0,Graduate,No,Semiurban,0,Yes,1
+6057.37,2511.64,70.96,360,1.0,Graduate,No,Urban,2,No,1
+7160.11,1152.63,144.15,360,1.0,Graduate,No,Rural,0,No,1
+7295.25,433.81,44.16,240,1.0,Not Graduate,No,Semiurban,0,No,1
+3483.8,1392.8,212.06,300,1.0,Graduate,Yes,Semiurban,2,No,0
+8099.03,2526.88,80.14,180,0.0,Graduate,No,Semiurban,3+,No,1
+2974.06,2686.81,113.25,300,1.0,Not Graduate,No,Urban,0,No,1
+3981.0,521.73,180.21,300,1.0,Graduate,No,Urban,2,No,0
+7248.34,2193.12,168.65,240,1.0,Graduate,No,Semiurban,2,No,1
+3371.29,1099.21,177.58,300,1.0,Graduate,No,Urban,0,No,0
+1897.52,3494.37,85.75,120,0.0,Graduate,No,Rural,0,No,1
+6556.18,442.8,150.4,360,1.0,Graduate,,Urban,1,Yes,1
+2444.18,2164.34,194.88,360,0.0,Graduate,No,Semiurban,2,Yes,0
+7551.48,1006.3,93.94,240,1.0,Not Graduate,,Rural,0,Yes,1
+4852.93,815.22,290.89,360,1.0,Not Graduate,No,Urban,0,Yes,0
+6514.25,2588.98,,120,1.0,Graduate,No,Semiurban,1,Yes,1
+6460.2,2870.03,42.12,240,1.0,Not Graduate,No,Rural,1,No,1
+7799.83,163.88,115.51,180,1.0,Graduate,No,Rural,0,No,1
+7342.47,2620.68,236.73,360,1.0,Graduate,No,Rural,0,Yes,1
+3356.29,1263.88,77.46,300,1.0,Graduate,No,Urban,,No,0
+4990.8,1363.27,74.11,120,0.0,Graduate,No,Rural,1,No,0
+6510.81,419.13,156.43,120,1.0,Graduate,No,Urban,2,No,1
+10190.39,2064.79,70.73,360,,Graduate,,Semiurban,3+,No,1
+7372.33,5463.74,69.12,180,1.0,Not Graduate,No,Urban,2,Yes,1
+9799.7,858.25,82.62,300,1.0,Not Graduate,,Urban,3+,Yes,1
+6663.76,3055.93,267.02,180,0.0,Graduate,No,Semiurban,3+,Yes,1
+8930.96,1325.41,164.93,180,1.0,Not Graduate,No,Urban,1,Yes,1
+6271.46,887.36,132.63,360,1.0,Not Graduate,No,Urban,1,Yes,1
+8769.55,341.78,85.44,300,1.0,Graduate,No,Semiurban,1,No,1
+4737.53,3349.67,193.73,360,1.0,Graduate,No,Rural,1,No,0
+10709.16,1451.43,173.2,360,1.0,Graduate,No,Semiurban,0,Yes,1
+6998.31,925.93,276.42,120,1.0,Graduate,No,Rural,0,Yes,0
+2699.44,1056.95,76.93,360,0.0,Graduate,No,Urban,0,Yes,1
+6608.14,2181.77,71.72,240,1.0,Graduate,No,Semiurban,0,Yes,1
+7383.04,924.68,42.83,300,1.0,Graduate,No,Rural,,No,1
+8222.51,587.47,166.91,120,1.0,Graduate,No,Urban,3+,Yes,1
+12346.78,1219.35,145.38,300,,Graduate,Yes,Urban,0,No,0
+4388.61,1190.4,105.01,120,0.0,Graduate,No,Urban,0,No,0
+12383.83,1170.0,42.31,240,0.0,Graduate,No,Rural,,Yes,1
+5609.59,934.84,250.39,360,,Graduate,No,Rural,0,No,0
+3887.35,3127.05,141.6,120,1.0,Graduate,Yes,Rural,2,Yes,1
+4433.8,6758.4,226.16,120,1.0,Not Graduate,,Urban,0,Yes,1
+7189.56,522.95,236.77,120,,Graduate,No,Rural,0,No,0
+3614.88,132.93,164.51,240,1.0,Graduate,No,Semiurban,2,No,0
+4775.38,1104.81,,300,0.0,Graduate,No,Rural,1,Yes,0
+6535.14,155.2,92.32,240,1.0,Not Graduate,No,Rural,2,Yes,1
+10672.24,307.0,135.88,120,1.0,Not Graduate,No,Urban,,Yes,1
+8118.28,870.91,,120,0.0,Graduate,No,Semiurban,0,Yes,0
+5713.56,2170.75,82.75,360,1.0,Graduate,Yes,Semiurban,0,No,1
+7175.05,1094.76,200.57,240,0.0,Graduate,No,Semiurban,0,Yes,0
+6249.16,89.07,194.27,240,1.0,Graduate,No,Rural,0,No,1
+3114.79,1083.38,191.77,180,0.0,Not Graduate,No,Urban,,Yes,0
+11494.69,1148.57,,300,1.0,Graduate,Yes,Rural,2,No,1
+10747.57,1163.77,86.14,180,1.0,Graduate,No,Urban,1,Yes,1
+5410.48,2820.04,290.08,180,1.0,Graduate,No,Semiurban,0,Yes,0
+4508.87,2505.86,242.87,300,1.0,Graduate,No,Rural,0,Yes,0
+3150.69,1409.36,132.72,360,1.0,Not Graduate,No,Urban,3+,Yes,1
+7374.33,4787.85,,360,0.0,Graduate,No,Rural,0,Yes,1
+7395.58,868.9,111.98,300,,Not Graduate,No,Urban,,No,0
+3763.04,1206.89,44.64,300,1.0,Graduate,No,Semiurban,,No,1
+6282.25,1308.29,,240,1.0,Graduate,No,Rural,1,Yes,1
+8007.12,337.83,165.19,240,1.0,Graduate,,Semiurban,0,Yes,1
+4365.11,1329.41,95.37,240,1.0,Graduate,No,Rural,3+,Yes,1
+5105.98,273.04,109.0,240,1.0,Graduate,No,Rural,0,No,1
+5083.12,757.95,108.48,120,0.0,Graduate,No,Urban,0,Yes,0
+3879.04,1457.67,136.79,120,1.0,Not Graduate,No,Urban,0,Yes,1
+5154.13,397.55,114.35,360,1.0,Graduate,Yes,Urban,0,Yes,1
+2468.4,1704.16,80.44,120,1.0,Graduate,Yes,Semiurban,0,Yes,1
+4961.81,656.94,136.56,120,1.0,Graduate,No,Semiurban,,Yes,1
+4997.01,990.2,160.98,240,1.0,Graduate,No,Rural,0,Yes,1
+5441.41,1924.9,142.91,240,1.0,Not Graduate,No,Urban,2,Yes,1
+6937.07,1250.17,42.44,300,1.0,Graduate,No,Semiurban,0,Yes,1
+3024.19,1675.54,175.92,240,1.0,Not Graduate,No,Rural,0,No,0
+3309.78,1840.69,67.63,300,1.0,Graduate,Yes,Semiurban,0,No,1
+3831.71,1234.35,159.64,300,1.0,Not Graduate,Yes,Rural,0,Yes,0
+2867.25,1746.4,163.11,120,1.0,Not Graduate,No,Urban,1,Yes,0
+7288.45,747.0,54.01,240,1.0,Not Graduate,No,Rural,2,No,1
+4275.72,1908.03,197.3,120,0.0,Graduate,Yes,Rural,1,Yes,0
+5518.9,1110.46,288.61,240,1.0,Graduate,No,Urban,0,Yes,0
+3675.99,3181.83,110.69,120,1.0,Graduate,No,Urban,0,No,1
+4718.51,1480.62,159.65,120,,Graduate,No,Rural,3+,Yes,0
+6417.39,841.7,100.99,120,1.0,Graduate,No,Semiurban,3+,Yes,1
+6556.61,1932.05,67.11,360,1.0,Not Graduate,No,Urban,0,Yes,1
+3379.62,3275.34,206.58,120,1.0,Graduate,No,Rural,0,Yes,0
+5393.65,907.18,161.63,180,1.0,Not Graduate,No,Urban,1,No,1
+3706.17,783.74,89.15,180,0.0,Graduate,,Urban,2,No,1
+5302.73,45.35,68.78,180,0.0,Not Graduate,No,Semiurban,0,No,1
+4108.74,1477.89,296.38,300,1.0,Graduate,,Urban,0,No,0
+11820.45,1023.98,59.13,120,1.0,Graduate,No,Rural,2,Yes,1
+7986.76,1926.3,172.82,180,0.0,Not Graduate,No,Rural,0,No,0
+6684.13,1956.16,140.47,300,1.0,Graduate,No,Urban,0,No,1
+4907.72,354.17,187.17,180,1.0,Not Graduate,No,Urban,0,Yes,0
+8089.04,2498.29,258.05,240,,Graduate,No,Semiurban,0,Yes,0
+5465.25,688.33,24.03,360,0.0,Graduate,No,Semiurban,3+,Yes,1
+11280.95,911.42,73.19,120,,Not Graduate,No,Semiurban,1,No,0
+8446.26,1711.29,120.87,360,1.0,Graduate,No,Rural,2,No,1
+4702.62,490.22,268.11,360,1.0,Not Graduate,No,Semiurban,0,Yes,0
+10707.06,790.68,103.34,240,0.0,Graduate,No,Rural,2,Yes,0
+4919.33,447.24,93.08,240,0.0,Not Graduate,No,Semiurban,0,No,0
+12128.42,2649.17,,240,1.0,Graduate,No,Rural,0,Yes,1
+10960.9,977.48,88.28,300,,Graduate,Yes,Urban,2,Yes,1
+6401.84,405.03,169.88,180,1.0,Graduate,No,Rural,0,No,1
+2516.72,434.51,121.27,120,1.0,Graduate,No,Urban,0,No,0
+6180.95,2355.72,87.09,240,0.0,Graduate,No,Rural,0,Yes,1
+3209.91,634.2,298.2,120,1.0,Graduate,No,Rural,0,No,0
+4167.39,894.13,110.39,120,1.0,Graduate,No,Urban,,No,1
+4315.47,1372.52,136.78,120,1.0,Graduate,No,Rural,2,Yes,1
+3196.41,1034.01,84.19,240,1.0,Graduate,No,Rural,0,Yes,1
+6191.38,195.79,66.83,240,1.0,Graduate,No,Semiurban,0,Yes,1
+3937.49,2076.04,181.13,180,1.0,Graduate,No,Urban,1,Yes,1
+5023.42,1096.85,47.93,240,0.0,Graduate,No,Urban,0,Yes,1
+4332.73,1661.47,162.7,240,1.0,Graduate,No,Semiurban,2,Yes,1
+6950.34,2185.08,18.69,120,0.0,Not Graduate,No,Semiurban,2,Yes,1
+6727.42,144.21,151.32,180,1.0,Graduate,No,Urban,0,Yes,1
+4839.37,2199.35,70.65,360,1.0,Not Graduate,No,Urban,1,Yes,1
+7103.96,5936.21,79.11,240,,Graduate,Yes,Urban,0,Yes,1
+9428.23,1793.44,110.85,240,0.0,Not Graduate,No,Semiurban,1,Yes,1
+1745.06,3215.9,63.82,360,1.0,Graduate,No,Semiurban,0,No,1
+4217.1,2587.66,40.51,120,1.0,Graduate,No,Rural,0,Yes,1
+3506.22,2142.76,116.73,180,1.0,Not Graduate,No,Semiurban,0,Yes,1
+4041.16,2651.28,185.69,120,,Not Graduate,No,Rural,,Yes,0
+1571.02,2964.37,144.1,300,0.0,Graduate,Yes,Rural,,No,0
+1705.24,3044.94,218.78,240,0.0,Graduate,No,Semiurban,0,Yes,0
+1070.46,433.34,43.72,300,1.0,Graduate,No,Semiurban,3+,No,1
+4401.88,2764.08,103.74,240,1.0,Graduate,Yes,Semiurban,0,No,1
+4343.59,1084.19,130.64,300,1.0,Not Graduate,No,Semiurban,1,Yes,0
+10025.03,3119.52,79.16,360,1.0,Graduate,No,Urban,0,Yes,1
+5974.22,1907.98,133.57,240,0.0,Graduate,No,Semiurban,2,No,1
+1693.69,427.0,212.88,240,0.0,Graduate,No,Rural,0,Yes,0
+7023.62,3412.26,165.05,300,1.0,Graduate,No,Rural,0,Yes,1
+23189.32,691.3,227.91,180,1.0,Graduate,Yes,Urban,1,Yes,1
+1748.53,1041.6,148.26,300,1.0,Not Graduate,No,Urban,2,No,0
+11366.3,3956.17,121.61,240,1.0,Graduate,Yes,Semiurban,2,Yes,1
+5482.85,1488.02,,240,1.0,Not Graduate,No,Urban,0,Yes,1
+4570.67,1005.11,136.31,180,1.0,Graduate,No,Semiurban,2,Yes,1
+4248.9,1257.44,287.25,120,1.0,Graduate,No,Semiurban,1,Yes,0
+6498.35,987.71,199.49,180,1.0,Graduate,,Urban,3+,No,1
+4588.9,2352.6,88.93,120,,Graduate,No,Urban,3+,Yes,1
+3151.66,1012.7,115.35,240,1.0,Not Graduate,No,Rural,0,No,1
+4323.73,1291.09,258.35,360,0.0,Graduate,No,Urban,1,Yes,0
+6581.56,2025.08,218.82,360,1.0,Graduate,No,Urban,1,No,1
+7571.64,1867.13,184.31,300,0.0,Graduate,No,Urban,1,Yes,0
+11889.06,743.15,174.44,180,1.0,Graduate,Yes,Rural,0,No,1
+5858.09,2372.64,60.36,180,0.0,Not Graduate,No,Semiurban,0,No,1
+9675.77,867.78,68.57,360,0.0,Graduate,No,Rural,0,No,1
+5110.3,531.14,144.63,120,1.0,Not Graduate,No,Urban,3+,Yes,1
+5435.25,219.3,80.05,180,1.0,Graduate,Yes,Urban,0,No,1
+5304.07,1158.29,111.33,120,0.0,Graduate,Yes,Urban,0,Yes,0
+6175.24,276.9,107.19,120,1.0,Graduate,No,Semiurban,0,No,1
+8168.79,654.45,170.1,120,0.0,Not Graduate,No,Rural,1,Yes,0
+4500.17,1316.65,147.48,120,1.0,Not Graduate,,Rural,3+,No,0
+3596.66,2920.51,210.52,300,1.0,Graduate,No,Semiurban,1,Yes,0
+8459.4,1064.11,148.89,300,1.0,Graduate,Yes,Rural,0,Yes,1
+8191.79,345.9,143.22,360,1.0,Graduate,No,Semiurban,3+,Yes,1
+10350.81,1224.74,128.29,300,,Graduate,No,Semiurban,0,Yes,1
+4175.69,2843.28,226.4,180,1.0,Graduate,No,Rural,3+,Yes,1
+5025.77,1044.34,129.01,300,1.0,Graduate,No,Rural,0,Yes,1
+8601.03,3262.76,87.49,180,1.0,Graduate,Yes,Semiurban,2,Yes,1
+4475.66,1310.89,178.63,180,1.0,Graduate,No,Rural,0,No,1
+7429.8,2205.26,120.96,120,1.0,Graduate,,Semiurban,3+,Yes,1
+5120.53,1571.84,198.28,360,1.0,Not Graduate,No,Rural,0,No,0
+6482.76,3156.58,238.3,120,1.0,Graduate,No,Rural,0,Yes,1
+3120.62,4997.16,115.48,120,1.0,Not Graduate,No,Rural,2,No,1
+5823.81,904.63,234.12,300,1.0,Graduate,No,Rural,0,Yes,1
+874.26,1504.11,200.82,300,1.0,Graduate,No,Rural,2,Yes,0
+9344.15,2919.07,95.83,180,0.0,Graduate,No,Urban,1,Yes,1
+7866.68,1612.94,80.88,300,0.0,Graduate,No,Urban,1,No,0
+3482.73,206.51,77.27,300,1.0,Graduate,No,Rural,0,Yes,0
+11460.76,1057.54,67.65,240,1.0,Graduate,No,Rural,3+,No,1
+9089.85,1602.76,222.98,180,1.0,Not Graduate,No,Rural,2,No,1
+3193.86,3750.49,116.34,180,1.0,Graduate,,Semiurban,0,Yes,1
+4337.61,1443.15,277.7,240,1.0,Not Graduate,No,Urban,0,No,0
+3283.35,615.33,89.71,180,0.0,Graduate,Yes,Semiurban,0,No,0
+6564.4,1631.11,98.86,360,1.0,Graduate,No,Urban,0,Yes,1
+4247.78,3500.26,166.09,360,0.0,Graduate,No,Urban,0,Yes,0
+1961.69,788.38,270.61,240,1.0,Not Graduate,No,Rural,2,No,0
+5423.96,877.37,96.55,300,1.0,Graduate,No,Rural,2,Yes,1
+8310.33,798.94,189.68,360,0.0,Not Graduate,No,Semiurban,2,No,0
+5878.64,395.76,128.74,240,1.0,Graduate,No,Semiurban,0,Yes,1
+7130.31,1394.62,,360,,Not Graduate,No,Rural,0,No,0
+6134.1,1272.67,83.41,120,,Graduate,No,Rural,2,No,1
+7721.54,234.95,180.01,240,1.0,Graduate,,Urban,2,No,0
+6382.3,659.71,,180,1.0,Graduate,No,Urban,1,Yes,1
+5287.89,1536.85,101.29,360,1.0,Graduate,No,Rural,0,Yes,1
+5845.55,2168.65,126.14,180,1.0,Graduate,No,Urban,1,Yes,1
+10522.46,2594.91,172.16,240,1.0,Graduate,No,Semiurban,0,Yes,1
+7310.38,2293.43,118.13,360,0.0,Graduate,No,Urban,0,No,1
+3477.06,1331.56,101.81,180,1.0,Graduate,No,Rural,1,Yes,1
+5803.26,331.06,120.15,300,1.0,Graduate,Yes,Urban,0,Yes,1
+6511.72,1113.95,118.65,300,1.0,Graduate,No,Rural,3+,Yes,1
+5207.09,76.62,165.26,120,1.0,Graduate,No,Urban,0,Yes,0
+1967.43,1542.36,105.27,240,1.0,Not Graduate,No,Semiurban,1,No,0
+3652.63,765.14,103.91,180,1.0,Not Graduate,No,Semiurban,2,Yes,1
+4594.78,139.15,,120,1.0,Graduate,No,Rural,0,No,1
+12057.18,1757.52,170.53,240,1.0,Not Graduate,No,Rural,2,Yes,1
+6956.8,3472.14,137.76,300,1.0,Graduate,No,Rural,1,Yes,1
+2470.37,281.01,225.71,180,0.0,Graduate,No,Urban,3+,Yes,0
+5360.76,1863.48,211.62,360,1.0,Graduate,No,Urban,0,Yes,0
+9787.9,966.92,144.61,300,1.0,Not Graduate,No,Urban,,Yes,1
+4219.28,690.75,122.16,360,1.0,Graduate,No,Semiurban,,No,1
+8746.11,692.12,128.95,360,1.0,Not Graduate,No,Rural,2,Yes,1
+2512.61,966.73,92.89,180,,Not Graduate,No,Urban,0,Yes,0
+999.28,963.81,84.29,180,1.0,Graduate,No,Semiurban,0,No,0
+9323.26,1290.96,77.94,360,0.0,Graduate,No,Rural,,Yes,1
+4483.11,631.83,117.0,120,1.0,Graduate,No,Semiurban,0,No,1
+2016.97,754.56,,360,1.0,Graduate,No,Rural,1,Yes,0
+4652.01,1989.77,265.43,360,0.0,Graduate,No,Urban,0,Yes,0
+6108.28,581.09,303.32,180,1.0,Graduate,No,Semiurban,0,Yes,0
+6847.09,1617.06,73.34,240,0.0,Graduate,No,Semiurban,0,Yes,1
+1309.24,1008.26,300.96,300,1.0,Graduate,Yes,Semiurban,1,Yes,0
+4061.07,845.88,73.91,180,1.0,Graduate,No,Rural,2,Yes,1
+5754.3,4227.45,129.32,120,1.0,Graduate,Yes,Rural,1,No,1
+6840.14,405.11,155.99,300,1.0,Graduate,Yes,Semiurban,,Yes,1
+3456.7,3632.34,135.08,180,1.0,Graduate,No,Rural,0,Yes,1
+5081.3,2392.2,96.41,180,1.0,Graduate,Yes,Semiurban,0,Yes,1
+4212.99,782.59,93.97,240,,Not Graduate,No,Urban,1,Yes,1
+6201.58,2439.92,190.71,120,1.0,Graduate,No,Semiurban,0,Yes,0
+9174.08,36.33,228.96,120,1.0,Graduate,Yes,Semiurban,3+,Yes,1
+4772.77,719.4,45.84,180,0.0,Not Graduate,No,Rural,3+,No,1
+2743.71,588.56,,240,1.0,Graduate,No,Rural,0,Yes,1
+3954.9,1772.73,,180,1.0,Not Graduate,No,Rural,,Yes,1
+11408.91,2198.66,140.94,360,1.0,Graduate,No,Urban,0,Yes,1
+3659.68,1751.92,58.87,360,,Not Graduate,No,Urban,0,Yes,1
+3025.99,1465.86,166.13,240,1.0,Not Graduate,No,Urban,1,Yes,0
+4635.63,2552.57,213.8,180,1.0,Graduate,,Rural,2,Yes,0
+5361.39,2307.48,83.1,240,1.0,Graduate,No,Semiurban,0,Yes,1
+4336.84,766.27,95.85,180,1.0,Not Graduate,No,Semiurban,2,Yes,1
+2520.03,842.3,142.21,180,1.0,Not Graduate,No,Semiurban,1,No,1
+6475.72,2216.75,123.89,360,,Not Graduate,No,Rural,3+,Yes,0
+6204.48,1281.23,96.12,300,1.0,Graduate,No,Rural,1,No,1
+7594.53,1350.06,66.64,120,1.0,Not Graduate,No,Urban,1,Yes,1
+6141.04,1486.88,100.43,120,,Graduate,No,Rural,0,No,1
+10984.84,217.92,35.5,240,1.0,Graduate,No,Semiurban,,No,1
+7859.36,736.54,174.32,120,0.0,Graduate,No,Urban,0,No,0
+7159.47,1884.12,88.29,360,0.0,Graduate,Yes,Urban,1,Yes,0
+9324.24,731.15,188.13,300,1.0,Graduate,No,Rural,0,Yes,1
+5971.79,1102.5,114.43,180,1.0,Graduate,Yes,Urban,0,Yes,1
+5131.92,1875.41,138.03,180,1.0,Graduate,No,Urban,0,Yes,1
+6442.66,2650.94,50.86,360,1.0,Graduate,No,Rural,0,Yes,1
+1912.07,2869.45,180.72,120,0.0,Not Graduate,No,Urban,0,Yes,0
+5980.53,2980.59,389.51,180,0.0,Graduate,Yes,Semiurban,3+,Yes,0
+5358.69,1187.34,105.61,120,1.0,Graduate,No,Rural,0,Yes,1
+6759.7,1092.01,136.72,360,1.0,Graduate,No,Semiurban,2,Yes,1
+8757.79,456.75,145.48,180,1.0,Graduate,Yes,Semiurban,0,Yes,1
+7253.02,3485.49,61.77,240,1.0,Graduate,Yes,Semiurban,0,Yes,1
+3960.14,1055.29,,300,1.0,Graduate,No,Semiurban,0,Yes,0
+8123.53,3431.0,,120,0.0,Graduate,No,Urban,0,No,1
+11056.59,1649.58,83.12,120,1.0,Not Graduate,No,Urban,0,Yes,1
+8859.07,2735.67,113.92,120,0.0,Graduate,No,Rural,0,No,1
+2872.19,1251.35,138.19,120,1.0,Graduate,No,Rural,0,Yes,1
+7218.72,2010.57,170.88,360,1.0,Graduate,Yes,Semiurban,3+,No,1
+3095.95,2799.5,117.16,360,1.0,Graduate,No,Semiurban,,Yes,1
+4897.62,881.41,118.75,360,0.0,Graduate,Yes,Rural,2,No,0
+6670.08,2991.33,358.93,360,1.0,Graduate,Yes,Rural,3+,Yes,0
+6277.52,519.17,203.1,180,1.0,Graduate,No,Rural,1,No,1
+8782.2,4154.69,107.16,360,1.0,Graduate,No,Rural,3+,Yes,1
+11080.79,1491.32,119.48,180,1.0,Graduate,No,Semiurban,0,Yes,1
+6972.31,746.78,292.06,240,1.0,Graduate,No,Rural,2,Yes,0
+4722.21,2359.63,171.19,360,1.0,Not Graduate,No,Urban,0,No,1
+1965.43,1706.36,216.09,240,1.0,Graduate,No,Semiurban,0,Yes,0
+9759.74,232.06,105.73,360,1.0,Graduate,No,Urban,1,No,1
+5371.85,967.16,99.33,240,1.0,Graduate,No,Rural,3+,Yes,1
+5503.17,543.51,257.24,300,0.0,Not Graduate,No,Urban,3+,Yes,0
+5707.81,589.68,124.14,240,1.0,Not Graduate,No,Rural,0,Yes,0
+6828.68,570.45,123.14,180,1.0,Graduate,No,Urban,0,No,1
+6919.23,1943.36,102.1,120,1.0,Not Graduate,No,Semiurban,2,Yes,1
+4934.45,2486.55,211.89,240,1.0,Graduate,No,Urban,1,No,0
+5347.03,688.15,222.35,120,1.0,Not Graduate,No,Semiurban,0,Yes,0
+4178.16,165.36,141.75,300,0.0,Graduate,No,Urban,0,Yes,0
+3958.63,4803.39,69.12,300,1.0,Graduate,No,Urban,2,Yes,1
+3949.28,1503.37,96.12,180,1.0,Graduate,Yes,Semiurban,1,Yes,1
+5317.99,2371.79,233.9,180,1.0,Graduate,No,Semiurban,0,No,1
+3582.39,1141.47,143.46,240,1.0,Graduate,No,Rural,1,Yes,1
+939.05,122.79,212.94,360,0.0,Graduate,No,Semiurban,1,Yes,0
+4683.46,1807.76,156.86,300,0.0,Graduate,No,Semiurban,3+,No,0
+2965.73,3867.75,74.41,120,1.0,Graduate,,Rural,1,Yes,1
+5888.43,783.34,165.39,360,1.0,Graduate,No,Semiurban,0,No,1
+4170.31,104.11,125.66,300,0.0,Not Graduate,No,Semiurban,2,Yes,0
+6866.93,454.16,97.54,240,1.0,Not Graduate,Yes,Urban,0,No,1
+3108.92,2452.16,102.05,300,1.0,Not Graduate,,Rural,3+,Yes,1
+2175.69,1696.78,210.27,180,0.0,Not Graduate,Yes,Rural,1,Yes,0
+5353.24,2999.77,145.9,120,1.0,Graduate,Yes,Urban,3+,Yes,1
+4589.42,1342.43,140.74,120,1.0,Graduate,No,Rural,0,Yes,1
+2832.53,2172.52,270.02,180,0.0,Graduate,No,Urban,1,No,0
+7862.2,943.91,,360,1.0,Graduate,No,Semiurban,2,Yes,1
+3383.02,489.95,122.59,180,1.0,Graduate,No,Rural,1,No,1
+3867.16,2176.78,93.09,120,1.0,Not Graduate,,Semiurban,0,Yes,1
+8527.88,2480.02,163.8,240,1.0,Graduate,No,Rural,0,Yes,1
+7045.83,799.35,142.02,360,1.0,Not Graduate,No,Semiurban,1,Yes,1
+3198.54,3638.36,106.85,300,1.0,Graduate,No,Rural,0,Yes,1
+4785.52,3705.84,113.79,240,1.0,Not Graduate,No,Rural,1,Yes,1
+3035.22,573.78,200.0,360,0.0,Graduate,No,Semiurban,0,Yes,0
+8250.89,598.89,225.4,120,1.0,Graduate,No,Urban,2,No,1
+8248.4,625.27,95.88,120,1.0,Not Graduate,No,Rural,0,Yes,1
+11807.93,1206.87,397.95,240,1.0,Graduate,No,Urban,0,Yes,1
+13841.47,981.79,60.79,360,,Graduate,No,Urban,0,Yes,1
+4146.63,388.75,72.78,300,1.0,Graduate,No,Urban,1,No,1
+7658.19,641.99,111.2,300,1.0,Graduate,No,Urban,0,Yes,1
+1999.42,126.43,86.45,180,1.0,Graduate,Yes,Urban,0,No,0
+6093.88,159.53,80.88,240,1.0,Graduate,Yes,Urban,2,Yes,1
+6776.86,314.05,,360,1.0,Graduate,Yes,Rural,0,Yes,1
+3476.31,4630.31,166.75,240,1.0,Graduate,No,Urban,3+,Yes,1
+4021.97,4265.78,134.65,300,0.0,Graduate,Yes,Rural,3+,Yes,1
+8273.41,2266.56,97.82,360,0.0,Not Graduate,,Rural,0,No,1
+6853.04,806.56,74.47,120,0.0,Not Graduate,No,Rural,2,Yes,1
+11129.14,308.41,72.58,120,1.0,Graduate,No,Semiurban,1,Yes,1
+10549.5,1320.67,222.15,360,0.0,Graduate,No,Urban,0,Yes,1
+2309.76,1844.31,217.69,240,0.0,Graduate,No,Semiurban,1,Yes,0
+4347.53,698.56,112.55,240,1.0,Not Graduate,No,Urban,2,No,0
+3295.02,1773.01,57.94,120,1.0,Not Graduate,No,Semiurban,3+,No,1
+7802.11,449.91,173.89,120,1.0,Not Graduate,No,Rural,1,Yes,1
+6368.24,820.95,112.77,300,1.0,Graduate,Yes,Semiurban,0,Yes,1
+3409.66,1084.22,204.23,360,1.0,Graduate,No,Rural,1,No,1
+3679.08,4349.69,71.93,240,1.0,Graduate,No,Semiurban,0,Yes,1
+9504.15,633.47,134.11,300,1.0,Graduate,No,Urban,1,No,1
+4585.01,1837.67,68.36,240,1.0,Graduate,Yes,Urban,2,Yes,1
+1819.02,547.9,87.72,120,1.0,Graduate,No,Semiurban,0,Yes,0
+3257.46,478.65,86.61,360,1.0,Not Graduate,No,Semiurban,0,No,1
+12160.05,695.79,111.65,180,0.0,Graduate,No,Urban,1,Yes,1
+8638.61,1356.54,231.39,360,0.0,Not Graduate,No,Semiurban,0,No,0
+2936.14,3958.73,137.63,180,1.0,Graduate,No,Semiurban,0,Yes,1
+6092.6,791.38,187.83,300,1.0,Not Graduate,Yes,Urban,,Yes,1
+8400.2,2493.25,133.4,180,1.0,Not Graduate,No,Rural,3+,Yes,1
+2292.61,4492.73,103.83,180,1.0,Not Graduate,No,Urban,1,Yes,1
+8817.32,1616.47,39.0,300,1.0,Not Graduate,No,Urban,0,No,1
+6823.67,2813.78,74.05,360,1.0,Not Graduate,No,Semiurban,1,Yes,1
+3906.34,662.12,128.35,300,,Graduate,Yes,Urban,0,Yes,0
+7313.88,1802.01,139.75,120,1.0,Graduate,No,Urban,2,No,1
+6409.02,2147.13,204.58,120,1.0,Graduate,No,Semiurban,1,No,1
+6608.06,369.8,49.6,180,1.0,Not Graduate,No,Semiurban,3+,Yes,1
+5992.73,603.82,328.96,300,1.0,Not Graduate,No,Rural,3+,Yes,0
+3612.45,1046.15,38.71,300,1.0,Graduate,No,Urban,0,Yes,1
+3949.18,713.28,124.21,300,1.0,Graduate,No,Rural,3+,No,0
+5005.15,1147.49,94.17,360,1.0,Graduate,No,Rural,3+,Yes,1
+5720.1,315.98,74.77,240,1.0,Not Graduate,,Rural,1,No,1
+7508.13,4202.58,261.77,240,1.0,Graduate,No,Rural,0,Yes,1
+12290.04,2673.51,96.18,240,1.0,Graduate,No,Urban,2,Yes,1
+6221.66,9307.99,47.4,360,1.0,Graduate,No,Urban,0,Yes,1
+7448.63,416.8,,300,1.0,Graduate,Yes,Urban,1,Yes,1
+8209.71,1853.96,216.83,240,1.0,Graduate,Yes,Rural,0,Yes,1
+7685.13,719.25,64.72,300,1.0,Graduate,No,Semiurban,1,Yes,1
+3544.74,475.92,55.75,180,1.0,Not Graduate,,Urban,3+,Yes,1
+9899.83,2569.72,141.07,240,1.0,Graduate,No,Rural,0,Yes,1
+9214.22,1390.95,111.24,180,1.0,Graduate,No,Rural,2,Yes,1
+5955.4,988.91,160.79,360,1.0,Not Graduate,Yes,Rural,0,Yes,0
+3650.06,1652.93,104.08,120,,Not Graduate,,Rural,1,No,0
+5678.21,628.0,182.25,360,1.0,Not Graduate,No,Rural,1,Yes,1
+2449.12,608.84,59.53,360,1.0,Graduate,No,Rural,0,No,1
+10471.33,742.54,,360,0.0,Not Graduate,Yes,Urban,1,Yes,1
+4125.26,2931.92,147.59,240,1.0,Graduate,No,Semiurban,2,Yes,1
+4886.01,2769.82,111.32,180,1.0,Not Graduate,No,Urban,0,Yes,1
+10140.87,397.36,101.14,240,1.0,Graduate,No,Urban,1,No,1
+9605.37,4082.41,173.84,120,,Graduate,No,Rural,1,Yes,1
+6522.76,1301.05,352.43,360,,Graduate,No,Urban,0,Yes,0
+11166.75,1831.57,53.94,300,1.0,Graduate,,Semiurban,3+,No,1
+3489.17,721.32,235.57,120,1.0,Not Graduate,No,Semiurban,1,Yes,0
+6524.27,1355.24,177.54,180,0.0,Graduate,No,Rural,0,Yes,1
+3503.53,473.11,98.8,120,1.0,Graduate,No,Semiurban,0,No,1
+8965.82,677.55,271.43,240,1.0,Graduate,No,Rural,0,No,1
+8826.59,2422.84,63.18,300,1.0,Graduate,No,Semiurban,1,No,1
+11518.63,2462.73,157.98,240,1.0,Not Graduate,No,Semiurban,,No,1
+5599.19,1893.85,116.24,360,0.0,Not Graduate,No,Urban,1,Yes,1
+12935.05,937.01,98.81,360,1.0,Not Graduate,No,Semiurban,2,No,1
+3359.84,390.44,68.33,120,0.0,Graduate,No,Rural,0,Yes,0
+5461.42,3177.03,422.52,360,1.0,Graduate,No,Semiurban,0,Yes,0
+3420.05,2591.37,98.37,360,1.0,Graduate,No,Semiurban,3+,Yes,1
+6123.97,193.26,29.7,180,1.0,Graduate,Yes,Urban,3+,No,1
+3568.12,2492.63,192.05,180,1.0,Graduate,Yes,Rural,0,No,0
+8976.67,988.42,151.12,240,1.0,Not Graduate,No,Rural,1,Yes,1
+6924.3,2198.48,110.51,240,1.0,Graduate,,Rural,0,Yes,1
+3219.11,320.46,105.04,180,1.0,Graduate,Yes,Urban,0,Yes,0
+8054.61,755.26,122.97,120,1.0,Graduate,No,Semiurban,2,No,1
+10815.04,1433.36,192.85,180,1.0,Graduate,No,Rural,,Yes,1
+7223.88,4203.72,152.2,240,1.0,Not Graduate,No,Semiurban,0,Yes,1
+2753.15,1436.21,164.85,300,1.0,Graduate,No,Semiurban,2,Yes,0
+5222.64,2851.12,164.81,360,1.0,Graduate,No,Semiurban,3+,No,1
+7637.03,1587.69,197.2,300,,Graduate,Yes,Urban,3+,No,0
+4994.16,1545.13,225.63,300,1.0,Not Graduate,No,Semiurban,1,No,0
+3338.48,1969.04,88.72,360,0.0,Not Graduate,No,Urban,0,Yes,0
+9431.97,1273.89,140.99,180,1.0,Graduate,No,Urban,0,No,1
+4894.67,2381.91,39.87,120,1.0,Graduate,No,Urban,2,Yes,1
+10818.03,507.58,220.39,300,1.0,Graduate,Yes,Rural,3+,Yes,1
+4358.6,1280.81,88.36,120,1.0,Graduate,No,Urban,2,No,1
+4761.94,4443.34,245.14,240,1.0,Not Graduate,No,Rural,2,Yes,1
+4197.4,2933.11,87.93,300,1.0,Not Graduate,,Urban,0,No,1
+5181.51,1693.09,,240,1.0,Not Graduate,No,Urban,0,Yes,1
+6873.65,2659.4,111.53,180,1.0,Graduate,No,Urban,0,Yes,1
+3424.87,3681.11,102.13,300,0.0,Not Graduate,No,Urban,,Yes,1
+3110.73,162.8,160.76,240,0.0,Graduate,No,Semiurban,0,Yes,0
+2265.92,1067.32,226.55,240,1.0,Not Graduate,No,Semiurban,0,Yes,0
+2118.15,752.95,110.13,180,1.0,Graduate,Yes,Urban,0,Yes,0
+2769.94,346.11,236.65,120,1.0,Graduate,Yes,Semiurban,1,No,0
+4344.39,4868.91,86.18,120,1.0,Graduate,No,Rural,2,No,1
+6073.53,2037.59,228.19,300,1.0,Graduate,No,Semiurban,1,Yes,1
+6703.64,2594.66,135.55,180,1.0,Graduate,Yes,Semiurban,2,Yes,1
+5946.68,782.16,,300,1.0,Not Graduate,No,Semiurban,1,Yes,1
+10266.15,1048.75,67.16,120,0.0,Graduate,No,Urban,0,Yes,1
+11712.6,1328.07,99.88,180,0.0,Graduate,No,Rural,0,Yes,1
+4905.52,1789.03,126.47,360,1.0,Graduate,No,Urban,3+,Yes,1
+3453.3,2319.78,214.16,180,1.0,Graduate,Yes,Rural,0,Yes,0
+13296.25,2216.13,114.88,180,1.0,Not Graduate,No,Urban,0,No,1
+9287.94,1106.22,82.45,360,1.0,Graduate,No,Semiurban,0,Yes,1
+8983.85,3778.83,144.1,240,1.0,Graduate,No,Rural,0,Yes,1
+4261.61,3276.57,310.04,240,0.0,Not Graduate,No,Semiurban,0,Yes,0
+8143.74,1657.48,152.13,240,1.0,Not Graduate,No,Rural,1,Yes,0
+5968.28,1366.85,114.18,120,1.0,Graduate,Yes,Rural,3+,No,1
+5410.42,1038.93,144.73,180,1.0,Not Graduate,,Urban,2,Yes,1
+5406.13,1796.66,79.35,360,1.0,Graduate,No,Urban,0,No,1
+7015.54,3159.51,252.58,120,1.0,Not Graduate,No,Semiurban,1,Yes,1
+10415.14,1391.16,250.43,360,1.0,Graduate,No,Semiurban,2,Yes,1
+13793.18,837.0,77.61,120,,Not Graduate,No,Rural,2,No,1
+4615.74,1367.33,247.33,120,1.0,Graduate,No,Rural,0,No,0
+6122.19,1680.38,145.48,120,1.0,Graduate,No,Urban,0,Yes,1
+5347.65,475.08,179.32,360,1.0,Graduate,No,Urban,2,Yes,1
+6807.91,362.44,127.82,300,1.0,Graduate,Yes,Urban,2,No,1
+5042.85,856.0,132.79,120,1.0,Not Graduate,No,Urban,0,Yes,1
+12758.36,3773.54,92.13,240,1.0,Graduate,No,Urban,0,Yes,1
+4026.26,3038.96,78.28,180,1.0,Graduate,No,Rural,1,Yes,1
+4618.75,279.81,76.02,300,1.0,Graduate,No,Rural,0,Yes,1
+4291.56,583.6,217.33,300,1.0,Graduate,No,Semiurban,0,Yes,0
+5227.45,2291.81,140.62,360,1.0,Not Graduate,No,Rural,0,Yes,1
+2873.05,949.92,80.24,300,,Graduate,No,Urban,0,No,0
+4330.64,1868.11,134.83,360,1.0,Graduate,No,Rural,0,Yes,1
+6778.04,298.1,48.99,360,1.0,Not Graduate,No,Rural,0,Yes,1
+6755.58,1345.94,79.37,240,1.0,Not Graduate,No,Rural,0,No,1
+6280.58,1239.69,227.85,120,1.0,Graduate,No,Semiurban,0,Yes,1
+10010.49,2603.44,97.35,300,1.0,Graduate,No,Semiurban,0,Yes,1
+6898.58,1789.32,214.09,120,1.0,Not Graduate,Yes,Rural,0,No,1
+9864.94,1486.53,122.49,120,1.0,Not Graduate,No,Rural,0,Yes,1
+13797.84,227.13,179.91,120,1.0,Not Graduate,No,Urban,0,Yes,1
+8235.26,4538.72,68.84,360,0.0,Not Graduate,,Semiurban,0,Yes,0
+2880.23,2176.1,166.53,120,1.0,Not Graduate,No,Urban,0,Yes,0
+6393.59,725.36,33.2,300,0.0,Not Graduate,No,Urban,0,No,1
+5973.48,1457.99,,360,1.0,Not Graduate,No,Rural,2,No,1
+10810.17,974.44,233.87,300,,Graduate,No,Rural,0,Yes,1
+5315.88,1131.91,130.51,360,0.0,Graduate,No,Rural,2,No,1
+3761.75,3006.67,77.27,180,0.0,Graduate,No,Urban,0,Yes,0
+4450.82,580.97,224.26,180,1.0,Graduate,No,Urban,3+,Yes,0
+2935.78,2241.08,328.8,180,1.0,Not Graduate,No,Urban,0,No,0
+921.45,3093.99,112.59,180,1.0,Not Graduate,No,Rural,1,No,1
+12785.81,1997.63,51.1,360,1.0,Not Graduate,,Rural,0,Yes,1
+5648.93,1178.17,131.46,120,1.0,Not Graduate,No,Rural,3+,No,1
+3078.74,679.51,185.36,240,1.0,Graduate,No,Urban,,Yes,0
+11246.32,767.03,115.82,240,0.0,Not Graduate,Yes,Urban,2,Yes,0
+12098.73,1481.08,36.16,180,1.0,Graduate,No,Semiurban,1,Yes,1
+6066.8,1388.89,176.1,120,1.0,Graduate,Yes,Rural,1,No,1
+2800.4,2441.53,86.47,300,1.0,Graduate,Yes,Urban,2,Yes,1
+4502.39,322.25,101.33,120,1.0,Not Graduate,No,Semiurban,3+,Yes,1
+5052.09,2980.89,52.58,300,1.0,Graduate,No,Urban,1,Yes,1
+5736.56,6549.79,27.88,240,1.0,Not Graduate,No,Urban,,Yes,1
+3276.0,1268.58,67.46,120,1.0,Graduate,No,Rural,0,Yes,1
+8536.47,1118.76,96.65,120,1.0,Graduate,No,Semiurban,0,No,1
+1722.96,1206.03,95.54,240,1.0,Graduate,No,Urban,0,Yes,1
+9154.34,1442.18,258.28,120,1.0,Graduate,No,Semiurban,0,Yes,1
+10017.43,1048.81,72.29,300,1.0,Not Graduate,No,Semiurban,1,Yes,1
+4714.62,167.06,205.11,120,1.0,Graduate,No,Rural,2,No,1
+5435.26,1184.95,138.19,300,1.0,Not Graduate,No,Semiurban,0,No,1
+10577.03,1509.27,276.86,180,0.0,Not Graduate,No,Rural,1,No,0
+7506.59,3203.06,123.5,120,1.0,Not Graduate,No,Rural,,Yes,1
+4794.33,573.9,38.63,300,,Graduate,Yes,Rural,2,No,1
+5064.68,4087.35,117.9,240,1.0,Not Graduate,No,Semiurban,0,Yes,1
+7033.36,990.64,28.93,180,1.0,Graduate,No,Urban,1,Yes,1
+12263.52,640.03,66.73,120,1.0,Graduate,No,Rural,3+,No,1
+5138.51,2176.51,118.86,300,1.0,Graduate,No,Urban,0,No,1
+4725.35,898.21,120.35,120,0.0,Not Graduate,No,Semiurban,1,No,0
+5718.05,1287.79,201.67,300,1.0,Graduate,No,Urban,2,Yes,1
+5733.77,1357.31,159.63,120,1.0,Graduate,No,Urban,0,Yes,1
+6479.66,2088.47,263.46,180,1.0,Graduate,No,Rural,3+,No,1
+5443.34,1258.01,201.56,180,1.0,Graduate,No,Rural,2,Yes,0
+9398.33,1151.67,189.31,120,1.0,Graduate,No,Rural,0,Yes,1
+3620.77,969.4,315.24,120,1.0,Not Graduate,No,Semiurban,0,No,0
+6804.35,1940.6,196.69,360,1.0,Graduate,No,Urban,1,Yes,1
+6925.08,858.99,241.6,120,0.0,Not Graduate,No,Semiurban,2,No,0
+3780.49,3275.84,,120,1.0,Graduate,No,Semiurban,0,No,1
+6773.77,1369.04,108.81,180,0.0,Not Graduate,No,Semiurban,1,Yes,0
+7006.98,241.76,156.28,120,1.0,Graduate,No,Semiurban,0,Yes,1
+1304.39,1679.48,133.42,240,1.0,Graduate,Yes,Rural,2,Yes,0
+3451.19,1887.52,84.79,120,1.0,Graduate,Yes,Urban,1,No,1
+10973.92,3300.96,190.44,360,1.0,Graduate,No,Rural,0,Yes,1
+4223.19,707.32,213.05,300,1.0,Not Graduate,,Rural,1,Yes,0
+3074.87,617.38,122.99,180,1.0,Graduate,No,Semiurban,2,No,1
+2067.33,2138.39,111.76,240,1.0,Not Graduate,No,Rural,0,Yes,1
+3292.89,2939.55,97.82,300,1.0,Not Graduate,No,Urban,2,Yes,1
+5336.13,682.37,194.41,240,1.0,Graduate,No,Semiurban,0,No,1
+2962.97,1634.72,110.58,180,1.0,Graduate,No,Rural,1,No,1
+7550.86,1275.06,131.29,360,1.0,Graduate,No,Semiurban,2,Yes,1
+3746.98,704.18,228.97,180,1.0,Graduate,No,Urban,0,Yes,0
+6502.19,1217.08,148.77,240,,Graduate,No,Semiurban,2,Yes,0
+10266.44,2797.53,131.3,240,1.0,Not Graduate,No,Rural,1,No,1
+9979.84,1373.55,93.52,180,1.0,Graduate,No,Rural,3+,Yes,1
+6451.58,1166.84,,120,1.0,Graduate,No,Urban,0,No,1
+3184.44,2058.99,86.22,180,1.0,Graduate,,Urban,0,Yes,1
+5507.64,2973.51,144.11,360,1.0,Graduate,No,Semiurban,2,Yes,1
+6547.72,564.51,99.92,180,1.0,Not Graduate,No,Rural,2,Yes,1
+14959.81,1685.17,106.92,300,1.0,Not Graduate,Yes,Urban,0,No,1
+2056.15,995.9,128.05,120,1.0,Not Graduate,,Urban,3+,Yes,0
+5516.74,1378.27,279.91,300,1.0,Not Graduate,No,Rural,1,Yes,1
+7430.0,2175.96,49.12,180,0.0,Graduate,Yes,Urban,3+,Yes,1
+5925.15,1061.75,154.92,120,1.0,Graduate,No,Urban,0,No,1
+6225.39,1250.53,67.16,300,1.0,Graduate,No,Rural,0,Yes,1
+3858.4,2641.37,110.57,300,1.0,Not Graduate,No,Urban,0,No,0
+8469.93,1854.38,94.74,120,0.0,Not Graduate,No,Rural,3+,Yes,1
+5734.99,1228.43,92.43,120,1.0,Graduate,No,Rural,0,No,1
+6215.07,1482.83,94.28,240,1.0,Graduate,No,Semiurban,3+,No,1
+8872.12,1401.62,112.25,120,0.0,Graduate,No,Rural,2,Yes,1
+4863.69,221.57,87.46,180,1.0,Not Graduate,No,Urban,0,No,1
+9736.03,1501.95,87.68,360,0.0,Graduate,No,Semiurban,0,Yes,1
